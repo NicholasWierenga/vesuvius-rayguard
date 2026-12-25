@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.dll
+*.so
+*.o
+*.dylib
+*.exe
+*.tif
+*.tiff
+*.np[yz]
+*.zarr/
+*.part
+.venv/
+.pytest_cache/
+cache/
+demo/
+build/

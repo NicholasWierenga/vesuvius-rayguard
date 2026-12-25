@@ -1,0 +1,22 @@
+{
+  "revision": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "sha256": {
+    "LICENSE": "87070eec603117b5365e2172999e81b08890aef91c1673383cf9779ee9c89976",
+    "vc_reader/include/vc_reader/composite.hpp": "62b560a180d9ae280ebcfe765e3c71701b521cc15e95acdaf4d7ba2aec204ca7",
+    "vc_reader/include/vc_reader/grid.hpp": "d42e854743f98a510eea035559e9e46d10c599b8fef4674c11b9a01c143720f6",
+    "vc_reader/include/vc_reader/display.hpp": "e4a39c2f99123e183a5ed71394017a9a0dae33b597b5f3f7d858d6f36a88df99",
+    "vc_reader/src/cpp/element_type.hpp": "5c301ab5bd1d390d0971b6fcb786f3ff08af67ad488886e2c9928af98493ac0c",
+    "vc_reader/src/cpp/grid/grid.cpp": "2e450ec4d0647dad0532021dd9b082982192366508cba370a9581daf891106e3",
+    "vc_reader/src/cpp/grid/points.hpp": "9e5afe675d391ff8a896d03911df3e1c72ded755b44e84c0d9738531dfa99a0c",
+    "vc_reader/src/cpp/grid/derivatives.hpp": "107b773334f3ca3c1ec975867b75a5688143510b32a5133dd92f5c0aa8516d98",
+    "vc_reader/src/cpp/grid/level_map.hpp": "14cf56f8adc5227b06c75fe1155ec630d9e2f780744a70c5501f5c233ee1e3b9",
+    "vc_reader/src/cpp/geometry/math.hpp": "bb34f012c1c021ab89e3e7d0736a1155aa50ce744a917a883de1511ff56de480",
+    "vc_reader/src/cpp/sample_point.hpp": "e74343f2134777d3dec179792774f29547257db8f20eaab16517830ab8d590e6",
+    "vc_reader/src/cpp/sampling_math.hpp": "ceb6ba8ad603f81db570544bd81a612160b3e0af546339845e8b0e75fce6d558",
+    "vc_reader/src/cpp/rounding.hpp": "93aa0540b758aff275f9493c7c581e0be8cc5efe0524c20c782966268f5564ba",
+    "vc_reader/src/cpp/composite/reducer.hpp": "229ebb4df3e4f58fbc4533efbd44bc4e30e7bcc04e7a0771340c371c2c9ce7d8",
+    "vc_reader/src/cpp/composite/reduce.cpp": "11aec596f029e60f9786823263772513f0568572f4366b9af12935b4b464db40",
+    "vc_reader/src/cpp/display/display.cpp": "1a5d8b7bae3b8ef20a6da7bea359ec0841ddd4cf22d5925581146ccc497549b3",
+    "vc_reader/src/cpp/display/pixels.hpp": "9dfe9f1a56456350fcfb4d34a31b6da3edb02e6df2b87b29089299b8fd68dfd7"
+  }
+}

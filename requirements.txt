@@ -1,0 +1,9 @@
+# Versions used for the reported run with Python 3.12
+numpy==2.5.5
+scipy==1.18.1
+tifffile==2026.12.12
+imagecodecs==2026.11.11
+zarr==3.5.0
+requests==2.34.2
+matplotlib==3.11.2
+pytest==9.2.0

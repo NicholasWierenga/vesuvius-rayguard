@@ -1,0 +1,290 @@
+[
+  {
+    "key": "1447",
+    "patch": 0,
+    "gauss10": {
+      "cells": 1212,
+      "core_cells": 796,
+      "mae": 2.3513914840865797
+    },
+    "vertex": {
+      "cells": 1272,
+      "core_cells": 858,
+      "mae": 2.355165340476042
+    },
+    "gauss10_simultaneous": {
+      "cells": 1277,
+      "core_cells": 848,
+      "mae": 2.3679639724294717
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 1277,
+      "core_cells": 848,
+      "mae": 2.367963971358483
+    }
+  },
+  {
+    "key": "1447",
+    "patch": 1,
+    "gauss10": {
+      "cells": 911,
+      "core_cells": 460,
+      "mae": 2.5208409541222223
+    },
+    "vertex": {
+      "cells": 733,
+      "core_cells": 413,
+      "mae": 2.494385921789734
+    },
+    "gauss10_simultaneous": {
+      "cells": 912,
+      "core_cells": 460,
+      "mae": 2.521578888637685
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 912,
+      "core_cells": 460,
+      "mae": 2.5166259701282603
+    }
+  },
+  {
+    "key": "1447",
+    "patch": 2,
+    "gauss10": {
+      "cells": 20,
+      "core_cells": 11,
+      "mae": 2.7992670720639174
+    },
+    "vertex": {
+      "cells": 78,
+      "core_cells": 45,
+      "mae": 2.850669386541019
+    },
+    "gauss10_simultaneous": {
+      "cells": 20,
+      "core_cells": 11,
+      "mae": 2.7992670720639174
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 20,
+      "core_cells": 11,
+      "mae": 2.806889929757928
+    }
+  },
+  {
+    "key": "1447",
+    "patch": 3,
+    "gauss10": {
+      "cells": 165,
+      "core_cells": 31,
+      "mae": 2.3495390739224544
+    },
+    "vertex": {
+      "cells": 181,
+      "core_cells": 30,
+      "mae": 2.3681864639545003
+    },
+    "gauss10_simultaneous": {
+      "cells": 173,
+      "core_cells": 31,
+      "mae": 2.3472233983977366
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 173,
+      "core_cells": 31,
+      "mae": 2.357851737934424
+    }
+  },
+  {
+    "key": "0841",
+    "patch": 0,
+    "gauss10": {
+      "cells": 2043,
+      "core_cells": 1189,
+      "mae": 1.3491026557490222
+    },
+    "vertex": {
+      "cells": 2088,
+      "core_cells": 1193,
+      "mae": 1.3500975171952754
+    },
+    "gauss10_simultaneous": {
+      "cells": 2165,
+      "core_cells": 1256,
+      "mae": 1.3834003366086716
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 2080,
+      "core_cells": 1191,
+      "mae": 1.3478872853220214
+    }
+  },
+  {
+    "key": "0841",
+    "patch": 1,
+    "gauss10": {
+      "cells": 1540,
+      "core_cells": 559,
+      "mae": 4.507706284153443
+    },
+    "vertex": {
+      "cells": 1588,
+      "core_cells": 546,
+      "mae": 4.685499412850632
+    },
+    "gauss10_simultaneous": {
+      "cells": 1583,
+      "core_cells": 558,
+      "mae": 4.509257769951119
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 1578,
+      "core_cells": 558,
+      "mae": 4.5092640646289714
+    }
+  },
+  {
+    "key": "0841",
+    "patch": 2,
+    "gauss10": {
+      "cells": 1125,
+      "core_cells": 351,
+      "mae": 5.827773934693349
+    },
+    "vertex": {
+      "cells": 1204,
+      "core_cells": 364,
+      "mae": 5.931368371822809
+    },
+    "gauss10_simultaneous": {
+      "cells": 1237,
+      "core_cells": 362,
+      "mae": 5.866810534957457
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 1151,
+      "core_cells": 352,
+      "mae": 5.863545330542795
+    }
+  },
+  {
+    "key": "0841",
+    "patch": 3,
+    "gauss10": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 5.028354821650721
+    },
+    "vertex": {
+      "cells": 10,
+      "core_cells": 3,
+      "mae": 5.02772753972374
+    },
+    "gauss10_simultaneous": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 5.028354821650721
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 5.03254183298763
+    }
+  },
+  {
+    "key": "0009B",
+    "patch": 0,
+    "gauss10": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 3.6499351936961424
+    },
+    "vertex": {
+      "cells": 87,
+      "core_cells": 67,
+      "mae": 3.8257379893051593
+    },
+    "gauss10_simultaneous": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 3.6499351936961424
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 3.651483288082166
+    }
+  },
+  {
+    "key": "0009B",
+    "patch": 1,
+    "gauss10": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 4.009242487143742
+    },
+    "vertex": {
+      "cells": 93,
+      "core_cells": 25,
+      "mae": 4.0008192206437645
+    },
+    "gauss10_simultaneous": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 4.009242487143742
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 4.028267263624303
+    }
+  },
+  {
+    "key": "0009B",
+    "patch": 2,
+    "gauss10": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 4.134061158300501
+    },
+    "vertex": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 4.129397242194676
+    },
+    "gauss10_simultaneous": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 4.134061158300501
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 0,
+      "core_cells": 0,
+      "mae": 4.1405014663868425
+    }
+  },
+  {
+    "key": "0009B",
+    "patch": 3,
+    "gauss10": {
+      "cells": 26,
+      "core_cells": 0,
+      "mae": 4.098038209191236
+    },
+    "vertex": {
+      "cells": 36,
+      "core_cells": 1,
+      "mae": 4.111662633451677
+    },
+    "gauss10_simultaneous": {
+      "cells": 26,
+      "core_cells": 0,
+      "mae": 4.098038209191236
+    },
+    "gauss10_fade_simultaneous": {
+      "cells": 26,
+      "core_cells": 0,
+      "mae": 4.101217064520222
+    }
+  }
+]
