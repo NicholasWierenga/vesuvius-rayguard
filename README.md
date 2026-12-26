@@ -22,6 +22,8 @@ On the displayed PHerc. 1447 window the full-depth affected count falls from 4,5
 
 For downstream code that needs a complete 16 × 16 × 28 stack, keep each qualifying native block first, then fill from one method. On 20 additional bends, 145 of 320 blocks qualified natively. Guard and preserve each reached **242**. Capped Gaussian smoothing gave 235 and simultaneous rollback gave 216. Linear reached 280 but moved the centers. Both the block layout and the checks matter. On the 32 × 32 layout plain smoothing narrowly beat guard, 49 to 48. [Matched comparisons and limits](BLOCKS-EXTENDED.md).
 
+**Using Villa flat inference?** Villa can interpret a small Zarr block with shape (28, 16, 16) as 16 layers. Reversing a 17-plane window after cropping also shifts it by one layer compared with our Reader study. [Check the axes, patch context and layer order](evidence/villa/README.md) before inference.
+
 ## Numerical limits
 
 For a single untiled 28-layer region at unit spacing, the [optional rounded-path repair](ROUNDED-REPAIR.md) checks all 27 steps between actual sample positions. Use `--rounded-gate` with guard or preserve after building the optional library. On the PHerc. 841 example below, it removed both new full-path failures while retaining every integer CT sample. It adds CPU cost and cannot guarantee agreement on a shorter subset of layers, a positive gap between rays, or correct sheet identity.
