@@ -4,7 +4,7 @@
 
 ## Whole held-out meshes
 
-We evaluated all pixel cells, including ones touching incomplete vertex stencils. The four grids had **74,211,200 supported pixels** in all. The unit below is an affected pixel cell, counted once if any of its four possible triangular prisms fails at any depth from −13.5 through +13.5. Both choices of diagonal are covered. RayGuard uses a 640-cell tile stride with locked shared edges. Gaussian σ10 uses the full 40-pixel filter halo across joins. See [the geometry test](METHOD.md) and [whole-grid CSV](evidence/results/whole.csv).
+We evaluated all pixel cells, including ones touching incomplete vertex stencils. The four grids had **74,211,200 supported pixels** and 74,170,551 testable cells with at least one complete triangle. The affected share fell from 0.641% to 0.398% of those cells, a 0.243 percentage point difference. The unit below is an affected pixel cell, counted once if any of its four possible triangular prisms fails at any depth from −13.5 through +13.5. Both choices of diagonal are covered. RayGuard uses a 640-cell tile stride with locked shared edges. Gaussian σ10 uses the full 40-pixel filter halo across joins. See [the geometry test](METHOD.md) and [whole-grid CSV](evidence/results/whole.csv).
 
 | PHerc. | Valid pixels | Bicubic | Linear | Gaussian σ10 | RayGuard | Fewer vs bicubic |
 |---|---:|---:|---:|---:|---:|---:|
@@ -71,7 +71,15 @@ The first maximum-intensity index shifted by more than three layers on **9,069 o
 
 All figures show CT cross-sections with matched contrast across methods. For each crop the illustrated row maximizes bicubic warning samples. The XY plane passes through its middle column, rounded to the nearest slice. Dots are sites in a one-voxel slab. The scale bar spans ten voxels. See [data credit and changes](DATA.md).
 
+## Numerical revision and replay
+
+The corrected kernel was rebuilt for all four meshes. Every row-band count reproduced. In [the whole-grid table](evidence/results/whole.csv) the PHerc. 1447 sum of guard rotations changed from 6,561,254.645 to 6,561,254.426 degrees. All other entries matched. The 31 development and test crop reports reproduced exactly, including CT values in the pinned CPU comparisons and the six decoder arms. This confirms the figures for these data. It does not establish equivalence on arbitrary meshes.
+
+[The rounded-sample verification](evidence/rounded/README.md) gives the two PHerc. 841 exceptions. The geometric checks are local tests of the nominal ray map. They do not certify every finite-precision address or the physical sheet sampled.
+
 ## Numerical checks
+
+The endpoint and rotation regressions in [the numerical tests](tests/test_contacts.py) and [the operator tests](tests/test_operator.py) reproduce eight failures in the original 9cfd93d build. The rebuilt implementation passed all eleven checks on Windows and Ubuntu. The [separate rounded endpoint example](tests/test_0841_precision.py) documents what this model cannot certify.
 
 The [native CPU harness](evidence/native/README.md) compiled pinned upstream vc_reader code with an in-memory CT adapter and serial work dispatch. It did not start VC3D, exercise its CLI executable, read its disk chunks or run CUDA.
 

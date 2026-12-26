@@ -53,10 +53,13 @@ def correct(p, d, valid, depth, target=.65, degrees=9.95, iterations=16, radius=
             # the edge of the active zone, before enforcing constraints.
             blend = np.clip(2 - 2*distance_transform_edt(before == 0)/radius, 0, 1)
             smoothed = unit(gaussian_filter(b, (sigma,sigma,0)))
-            side = smoothed - b * dot(b, smoothed)[..., None]
-            cosine = np.maximum(dot(b, smoothed), np.sqrt(dot(side,side)) / np.tan(np.deg2rad(degrees)))
+            alignment = dot(b, smoothed)
+            side = smoothed - b * alignment[..., None]
+            cosine = np.maximum(alignment, np.sqrt(dot(side,side)) / np.tan(np.deg2rad(degrees)))
             candidate = unit(side + b*np.maximum(cosine, 1e-7)[..., None])
-            change = v & (blend > 0)
+            # The tangent is ill-conditioned for an antiparallel mean.
+            # Do not magnify float32 roundoff into an arbitrary rotation.
+            change = v & (blend > 0) & (alignment > -1 + 64*np.finfo(np.float32).eps)
             out[change] = unit(b[change] + (candidate[change]-b[change])*blend[change,None])
         _k.relax(*v.shape, a.ctypes.data, b.ctypes.data, out.ctypes.data, v.ctypes.data,
                  active.ctypes.data, before.ctypes.data, depth, target, np.deg2rad(degrees), iterations, int(lock_border))

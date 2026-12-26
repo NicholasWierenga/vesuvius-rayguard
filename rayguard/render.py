@@ -97,6 +97,8 @@ def render(grid, array, box, out, *, origin=(0,0,0), layers=28, step=1., flip=Fa
         lost += int(np.count_nonzero(~local[j] & was_positive))
     warn = valid & (limits.min(-1) <= depth)
     angle = np.degrees(2*np.arcsin(np.minimum(1, np.linalg.norm(d-n, axis=-1)/2)))
+    if not np.isfinite(angle).all() or angle.max()>10:
+        raise RuntimeError('A ray rotation exceeded the 10-degree bound')
     info = dict(mode=mode, source=source, roi_xywh=list(map(int, box)), canvas_wh=grid.size,
                 offsets_along_geometric_normal_voxels=offsets.tolist(), lock_border=lock_border, tile_step=tile_step,
                 dtype=str(array.dtype), valid_pixels=int(valid.sum()), pixels=int(valid.size),

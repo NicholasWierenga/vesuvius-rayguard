@@ -8,6 +8,12 @@ When a surface turns sharply, neighboring normals can meet inside a requested st
 
 PHerc. 9B, segment 20250919140325. In this crop, both linear interpolation and RayGuard clear all 371 affected cells. Linear moves the central surface by up to 1.63 voxels. RayGuard keeps it fixed. [Figure sources and CC BY-NC 4.0 credit](DATA.md) · [Two harder examples and the regressions](RESULTS.md)
 
+## Numerical limits
+
+Rebuild the native library after a source update. The numerical revision catches exact endpoint contacts missed by the earlier implementation and avoids excessive tilt for an almost antiparallel mean. The model checks local orientation continuously in depth. **Rounding CT query coordinates can still reverse a nearly collapsed edge.** On one PHerc. 841 crop, two previously clear cells failed at the rounded negative endpoint despite passing in the analytical model. [Exact rounded-coordinate example and offline test](evidence/rounded/README.md)
+
+[Recheck the numerical fixes and rounding limits](RECHECK.md) · [Export complete rectangular stacks](BLOCKS.md)
+
 ## How this relates to Villa
 
 [aviad12g’s Villa PR #1761](https://github.com/ScrollPrize/villa/pull/1761) already describes exporting final sampling rays and checking both triangulations throughout the depth interval. Its diagnostic leaves the images unchanged. [evilaliv3’s merged PR #2449](https://github.com/ScrollPrize/villa/pull/2449) gives linear patches continuous interpolated vertex normals. We use that improved linear mode as a baseline.
@@ -67,9 +73,13 @@ with np.load(out / "geometry.npz") as g:
 
 Keep the status mask. Invalid geometry produces zeros. For partial CT footprints, missing neighbors contribute zero. A positive local test cannot exclude distant crossings or determine whether a ray reaches another sheet. [Field definitions, algorithm and edge cases](METHOD.md)
 
+## Use complete profiles
+
+For a small, complete export, run `python -m rayguard.profiles ../ray-demo/guard ../profiles.npz`. It packs measured intensity vectors with global canvas row and column, centers, directions and signed offsets. A profile must have status 3 at every layer. Profiles touching a horizontal or vertical neighbor closer than 0.25 voxel at any sampled layer, or a nonpositive rounded endpoint triangle, are excluded. The optional `--min-gap` sets the distance cutoff. The original TIFFs remain unchanged. The per-pixel `rejection_bits` array marks incomplete profiles with 1, close neighbors with 2 and rounded endpoint warnings with 4. Flags can combine. This extra filter does not exclude every possible distant overlap or between-layer reversal.
+
 ## What the tests show
 
-Across four held-out meshes with 74.2 million supported pixels, the number of cells containing a failed orientation test fell from **475,285 to 295,114** (37.9%). No previously passing triangle failed under the same full-depth test. Linear interpolation had fewer affected cells in total, while moving centers and creating 84,567 newly affected cells.
+Across four held-out meshes with 74.2 million supported pixels, the number of cells containing a failed orientation test fell from **475,285 to 295,114** (37.9%). No previously passing triangle failed under the same full-depth analytical test. Final float32 addresses can still collapse. The [PHerc. 841 regression](tests/test_0841_precision.py) demonstrates two new endpoint exceptions when evaluating differences between rounded samples. Linear interpolation had fewer affected cells in total, while moving centers and creating 84,567 newly affected cells.
 
 On 12 held-out bend crops from three scrolls, RayGuard lowered error in reconstructing fixed CT voxels from the stack by **2.2%** on average. All four clean controls matched bicubic exactly. **Gaussian smoothing of directions did better on this error measure** (3.1%) and introduced new local failures. The right choice depends on whether preserving pixel registration and avoiding new folds matter. Many severe folds remain. The test measures recoverable CT signal with a fixed decoder. It establishes no improvement in reading or sheet identification.
 

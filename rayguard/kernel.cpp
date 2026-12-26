@@ -34,18 +34,54 @@ struct Tri {
     bool valid(const uint8_t* v) const { return v[i] && v[j] && v[k]; }
 };
 
+// Re-evaluate a near-double root directly from the displaced edges.
+// J(-b/2a) = -disc/(4a). Retain a clear near miss when its positive
+// minimum exceeds the local roundoff estimate. Count ambiguity as contact.
+#if defined(__GNUC__)
+__attribute__((cold,noinline))
+#endif
+double refine_disc(Tri f,const float* p,const float* d,Vec ray,double a,double b) {
+    constexpr double tol=64*std::numeric_limits<double>::epsilon();
+    const double t=-.5*b/a;
+    const Vec u=get(p,f.j)-get(p,f.i), v=get(p,f.k)-get(p,f.i);
+    const Vec s=get(d,f.j)-get(d,f.i), r=get(d,f.k)-get(d,f.i);
+    const Vec w=u+s*t, q=v+r*t;
+    const double ew=tol*(length(u)+std::abs(t)*length(s));
+    const double eq=tol*(length(v)+std::abs(t)*length(r));
+    const double error=(ew*length(q)+eq*length(w)+ew*eq)*length(ray);
+    const double value=dot(cross(w,q),ray);
+    if (value>error) return -1;
+    return std::max(0.,-4*a*value);
+}
+
 // At fixed depth the determinant is affine over each triangle. Its three
 // vertex values are quadratics. Return the open component containing zero.
 struct Interval {
     double minus,plus;
     explicit Interval(double t) : minus(t),plus(t) {}
-    void clip(double a,double b,double c) {
+    void clip(double a,double b,double c,Tri f,const float* p,const float* d,Vec ray) {
         if (c<=0) { minus=plus=0; return; }
-        const double disc=b*b-4*a*c;
+        constexpr double tol=64*std::numeric_limits<double>::epsilon();
+        const double bb=b*b, ac=4*a*c;
+        double disc=bb-ac;
+        if (std::abs(disc)<=2*tol*bb && a>0) {
+            disc=refine_disc(f,p,d,ray,a,b);
+        }
         if (disc<0) return;
-        const double r=std::sqrt(disc);
-        if (r>b) plus=std::min(plus, 2*c/(r-b));
-        if (r>-b) minus=std::min(minus, 2*c/(r+b));
+        // Compute the closer root without subtracting nearly equal
+        // values and derive a distant root from the product c/a.
+        const double root=std::sqrt(disc), denom=root+std::abs(b);
+        if (denom==0) return;
+        // Small inward bias keeps rounded closed endpoints conservative.
+        constexpr double inward=1-8*tol;
+        const double first=(2*inward*c)/denom;
+        if (b<0) {
+            plus=std::min(plus, first);
+            if (a<0) minus=std::min(minus, (-.5*inward*denom)/a);
+        } else {
+            minus=std::min(minus, first);
+            if (a<0) plus=std::min(plus, (-.5*inward*denom)/a);
+        }
     }
     bool unsafe(double t) const { return plus<=t || minus<=t; }
 };
@@ -55,7 +91,7 @@ inline Interval window(Tri f,const float* p,const float* d,double outer) {
     const Vec a=cross(m-n,l-n), b=cross(m-n,v)+cross(u,l-n), c=cross(u,v);
     Interval s(outer);
     const double leading=dot(a,n);
-    for (Vec ray : {n,m,l}) s.clip(leading,dot(b,ray),dot(c,ray));
+    for (Vec ray : {n,m,l}) s.clip(leading,dot(b,ray),dot(c,ray),f,p,d,ray);
     return s;
 }
 
