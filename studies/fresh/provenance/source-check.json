@@ -1,0 +1,61 @@
+{
+  "treatments_sha256": "9c853450d0329243a7cb839fdca3728e4722a27abb60d4eb8a5e36c6a7322d56",
+  "registered_arms": [
+    "bicubic",
+    "linear",
+    "gaussian_3",
+    "gaussian_5",
+    "gaussian_10",
+    "gaussian_15",
+    "gaussian_10_simultaneous",
+    "gaussian_10_sequential",
+    "guard",
+    "preserve",
+    "guard_rounded",
+    "preserve_rounded",
+    "gaussian_revert",
+    "spaced"
+  ],
+  "verified_source_files": 54,
+  "gate_freeze": "de4fabc251f406eaaa449f928fc3239b15621016db1ef052046b58c28c77b2bd",
+  "gate_cpp_normalized_sha256": "fcd340fed71804d7ebd9427452595a697df461222a3b002690dba34ba79fec19",
+  "tree_gate_matches": true,
+  "tree_wrapper_matches": false,
+  "historical_git": {
+    "9cfd93dd18bd080e9641056559d1deec7760d12c": {
+      "guard_python_matches": false,
+      "preserve_present": false,
+      "rounded_gate_present": false
+    },
+    "87d7fd9214cfc2f396fa0edd2a9102c53b5ae137": {
+      "guard_python_matches": true,
+      "preserve_present": false,
+      "rounded_gate_present": false
+    }
+  },
+  "verified_overlay_sources": [
+    "evidence/demo.py",
+    "evidence/rounded/verify.py",
+    "evidence/rounded_gate_cost.py",
+    "evidence/rounded_gate_motion.py",
+    "evidence/rounded_gate_study.py",
+    "evidence/rounded_matched.py",
+    "rayguard/__main__.py",
+    "rayguard/render.py",
+    "rayguard/rounded_gate.cpp",
+    "rayguard/rounded_gate.py",
+    "tests/test_rounded_gate.py"
+  ],
+  "tree_changes_vs_pack": [
+    {
+      "file": "rayguard/render.py",
+      "tree_sha256": "a316f815d0a421ff13079e8fc40f61ba21cd310b314f5ed74fa391f004c12660",
+      "pack_sha256": "2491e6b6f492089c65076411a7e4dac72b83126fd546cfdf9b8f364cd23f5d6f"
+    },
+    {
+      "file": "rayguard/rounded_gate.py",
+      "tree_sha256": "7f07a98d6a685ed7fc384c0d77423ef54f85d0fc04e19b89fd768d82ce5b6134",
+      "pack_sha256": "2a80f1e066f55067bdb6e0c9887e841e75660d4d6598546c6cd06ccf4c1b1eb8"
+    }
+  ]
+}

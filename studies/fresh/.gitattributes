@@ -1,0 +1,5 @@
+* text eol=lf
+profiles/packscore.py -text whitespace=cr-at-eol,-blank-at-eof
+audit/evidence/** -text whitespace=cr-at-eol,-blank-at-eof
+audit/blind_gate.py -text whitespace=cr-at-eol,-blank-at-eof
+audit/acceptance.py -text whitespace=cr-at-eol,-blank-at-eof

@@ -1,0 +1,7 @@
+# Outcome-blind depth-order check
+
+2026-12-26 UTC. Only the five non-HF native bicubic stacks and the corresponding public, non-t2, level-zero unsmoothed intensity stacks are in scope. No labels, prediction maps, image presentation or protocol changes. Use the published scale, pitch and depth step. For each fixed ROI use the nine whole 128² tiles containing the combinations of the 1/4, 1/2 and 3/4 positions on each axis. Use identical XY indices. No adjustment for image or depth registration. Missing objects with 404 responses count as fill-only tiles under the public Zarr metadata.
+
+Compare the local 28-layer stack to both forward and depth-reversed references over columns where at least one plane is nonzero in each. Give mean absolute error and Pearson correlation in the pooled samples, the number of shared versus empty columns and the per-tile sign count. Also report full-rectangle absolute errors. The 31-plane PHerc0009B reference is centered at index 15, so its index for local plane k is k+1.5, evaluated by mean of k+1 and k+2. This is an approximate depth comparison even if the original CT resampling was exact. No optimal offset or warp search. The experiment checks sign consistency with released imagery and cannot establish which side contains ink.
+
+Raw payload ceiling 9 × 128² × (4 × 28 + 31) = 21,086,208 bytes for the full plan before transport overhead. Retry only bounded connection failures. No downloaded intensities will be retained.

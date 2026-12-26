@@ -17,7 +17,7 @@ def test_profile_readback(tmp_path,flip):
     grid=Grid(p,(.2,.2))
     ct=np.broadcast_to(np.arange(50,dtype='u1')[:,None,None],(50,58,62))
     out=tmp_path/'src'
-    render(grid,ct,(2,5,20,25),out,layers=7,flip=flip,mode='guard')
+    render(grid,ct,(2,5,20,25),out,layers=7,flip=flip,mode='preserve')
     saved=tmp_path/'profiles.npz'
     stats=extract(out,saved)
     assert stats['profiles']==stats['complete']==stats['accepted']==500
@@ -25,7 +25,7 @@ def test_profile_readback(tmp_path,flip):
         assert a['intensity'].shape==(500,7)
         assert not a['rejection_bits'].any() and not a['endpoint_bits'].any()
         np.testing.assert_array_equal(a['canvas_yx'][0],[5,2])
-        assert json.loads(a['render_metadata'].item())['mode']=='guard'
+        assert json.loads(a['render_metadata'].item())['mode']=='preserve'
         np.testing.assert_array_equal(a['intensity'][0],np.arange(14,21)[::(-1 if flip else 1)])
     with pytest.raises(ValueError):
         extract(out,saved)

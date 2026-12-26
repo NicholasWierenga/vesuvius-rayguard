@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-26T00:53:30.048050+00:00",
+  "files": {
+    "gate.cpp": "07b1ac93981d13e9bc260240c6de5bbef2bc027006f4201d494e174c9caea75f",
+    "gate.py": "cfcd5fe3fb2a87ed5b6137e06d78ba7a68fb3ab427346bf159a35c2648ec9f14",
+    "study.py": "5aa717a4b1e79915817d6041e0af6b63ef193b1c0f65316cc56ab985447da598",
+    "PROTOCOL.md": "2bca0f6f6f462cf324f457b5c499983f941d32d34e63ca2b10f429a4a08de9eb",
+    "dev_final.csv": "c26e94edac615aefcd95d3b3a92c6b6228274a8fea594a7dff4c613f327df532",
+    "../full-qa/rayguard/kernel.cpp": "64d86d5122048e1fb24c41a6ea0d280dabf3bd8faf50899c6ddf539f4645bdfa",
+    "../full-qa/rayguard/guard.py": "8c95b9728c3d6bce35caec23cdc36b6aa0f05bd82801a601d48458939f9c3368",
+    "../full-qa/rayguard/preserve.py": "dbf06529bc65919b5b23e4fad576f1943e225aac7251c885b5822dfd5010af78",
+    "../full-qa/rayguard/adaptive_refine.hpp": "e6c0ef1ccc498bd4a4947c777dba7c6a90f0a01f25816def331216121cc76c4c",
+    "../full-qa/rayguard/conserve.inc": "21fd8e3e42fecbc162eaa7e28f76be9f5e790f21651519564adf05196212f0ea",
+    "../full-qa/rayguard/polish.inc": "f021153327f90d5359eca76f87ae1ca9479333c29075c30e4c635f4ac2f38eab",
+    "../full-qa/rayguard/grid.py": "00a023dfd21dc1d39b17471a11fe3e4136929936719eb2d4807f897a82669e8c",
+    "../full-qa/rayguard/sample.py": "19087ee53a38e4bdd8d07b9be47cf5a8730b3d2ef31c86dd5dfa292e7ced5f24"
+  }
+}

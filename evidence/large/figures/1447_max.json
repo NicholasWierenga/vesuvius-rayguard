@@ -1,0 +1,158 @@
+{
+  "anchor": [
+    4379,
+    2792
+  ],
+  "crop": [
+    4104,
+    2544,
+    512,
+    512
+  ],
+  "depth": -13.5,
+  "detail": [
+    4337,
+    2754,
+    64,
+    44
+  ],
+  "layer": 0,
+  "methods": {
+    "bicubic": {
+      "center_max": 0.0,
+      "center_spacing": {
+        "expanded_1_5": 255,
+        "median": 1.0125992084588793,
+        "near": 0,
+        "p95": 1.4831300632061604,
+        "pairs": 5524
+      },
+      "expanded_1_5": 1418,
+      "failed_positions": 1363,
+      "full_window_cells": 10507,
+      "max_angle_deg": 0.0,
+      "median": 1.1222995237465982,
+      "near": 340,
+      "new_analytical_triangle_sites": 0,
+      "new_rounded_cells_also_clear_in_bicubic_model": 0,
+      "new_rounded_endpoint_cells": 0,
+      "new_rounded_endpoint_triangle_sites": 0,
+      "p95": 1.9276597315475847,
+      "pairs": 5524,
+      "rays_sha256": "0e8362ac194aa0e5b195b709b24eab628cda08fdc92d238a89d798a961d1fe88",
+      "rounded_cells_clear_in_analytical_test": 0,
+      "rounded_endpoint_cells": 10346,
+      "shorter_signed_intervals": 0,
+      "stack_sha256": "dbfcb07297b783c528e78405fe71ea63d1091114cec9c0f46c99093bdc5d4a0e",
+      "total_samples": 7340032,
+      "xy_centers": 0,
+      "xy_flagged": 34,
+      "xy_positive": 19
+    },
+    "guard": {
+      "center_max": 0.0,
+      "center_spacing": {
+        "expanded_1_5": 255,
+        "median": 1.0125992084588793,
+        "near": 0,
+        "p95": 1.4831300632061604,
+        "pairs": 5524
+      },
+      "expanded_1_5": 891,
+      "failed_positions": 1118,
+      "full_window_cells": 7892,
+      "max_angle_deg": 9.950002934081272,
+      "median": 0.9921500145048756,
+      "near": 397,
+      "new_analytical_triangle_sites": 0,
+      "new_rounded_cells_also_clear_in_bicubic_model": 0,
+      "new_rounded_endpoint_cells": 96,
+      "new_rounded_endpoint_triangle_sites": 150,
+      "p95": 1.7439077949815456,
+      "pairs": 5524,
+      "rays_sha256": "a19a268b2d262c17eff2329b720019cb34d15d436a2e43601d30288d07d7976a",
+      "rounded_cells_clear_in_analytical_test": 1,
+      "rounded_endpoint_cells": 7829,
+      "shorter_signed_intervals": 582,
+      "stack_sha256": "3e2963be80deba3191c24133313ae0ea5a47ed9d97095dddb379b1462f5d6a29",
+      "total_samples": 7340032,
+      "xy_centers": 0,
+      "xy_flagged": 39,
+      "xy_positive": 12
+    },
+    "linear": {
+      "center_max": 5.315518379211426,
+      "center_spacing": {
+        "expanded_1_5": 54,
+        "median": 1.0059673905701998,
+        "near": 0,
+        "p95": 1.3866669260860407,
+        "pairs": 5524
+      },
+      "expanded_1_5": 165,
+      "failed_positions": 1024,
+      "full_window_cells": 8937,
+      "max_angle_deg": 62.17079319752151,
+      "median": 0.7374998229259536,
+      "near": 396,
+      "new_analytical_triangle_sites": 3195,
+      "new_rounded_cells_also_clear_in_bicubic_model": 3059,
+      "new_rounded_endpoint_cells": 3195,
+      "new_rounded_endpoint_triangle_sites": 3684,
+      "p95": 1.474422577812946,
+      "pairs": 5524,
+      "rays_sha256": "6f8d38510244b2f818ea69a72df253c7fb238de03380131a5ea4f268f3d19ab9",
+      "rounded_cells_clear_in_analytical_test": 2,
+      "rounded_endpoint_cells": 8938,
+      "shorter_signed_intervals": 5667,
+      "stack_sha256": "1fea70e966b71ebe65a00b242c2a3c1034c963311c163481f069cf01d2161d9a",
+      "total_samples": 7340032,
+      "xy_centers": 0,
+      "xy_flagged": 1,
+      "xy_positive": 13
+    },
+    "preserve": {
+      "center_max": 0.0,
+      "center_spacing": {
+        "expanded_1_5": 255,
+        "median": 1.0125992084588793,
+        "near": 0,
+        "p95": 1.4831300632061604,
+        "pairs": 5524
+      },
+      "expanded_1_5": 1304,
+      "failed_positions": 945,
+      "full_window_cells": 5545,
+      "max_angle_deg": 9.95000181491599,
+      "median": 1.0580605829325247,
+      "near": 357,
+      "new_analytical_triangle_sites": 0,
+      "new_rounded_cells_also_clear_in_bicubic_model": 25,
+      "new_rounded_endpoint_cells": 133,
+      "new_rounded_endpoint_triangle_sites": 152,
+      "p95": 2.0508567422479826,
+      "pairs": 5524,
+      "rays_sha256": "161e317aa140d6555875e2a9c7527d84d1d2388adc591c8b670d49ebec581b55",
+      "rounded_cells_clear_in_analytical_test": 35,
+      "rounded_endpoint_cells": 5499,
+      "shorter_signed_intervals": 0,
+      "stack_sha256": "9f74766cc2a39e572131cdfae2b2d0e66c8f09dd69bdba51622006520c58d7f0",
+      "total_samples": 7340032,
+      "xy_centers": 0,
+      "xy_flagged": 17,
+      "xy_positive": 26
+    }
+  },
+  "row": 2792,
+  "window": [
+    32.0,
+    185.0
+  ],
+  "xy": [
+    5426,
+    3011,
+    13007,
+    64,
+    44
+  ]
+}

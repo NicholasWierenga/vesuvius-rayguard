@@ -60,16 +60,28 @@ def geometry(path,mode):
     with np.load(sub/'geometry.npz',allow_pickle=False) as record:
         a={k:record[k] for k in record.files}
     status=tifffile.imread(sub/'status.tif')
-    assert np.all(status & 1)
+    if status.shape!=(28,80,80) or status.dtype!=np.uint8 or not np.isin(status,(1,3)).all():
+        raise ValueError('Expected full CT support and uint8 status 1 or 3 at every site')
+    t=a['offsets']
+    expected_offsets=np.arange(28,dtype='f')-13.5
+    if t.dtype!=np.float32 or not (np.array_equal(t,expected_offsets)
+                                   or np.array_equal(t,expected_offsets[::-1])):
+        raise ValueError('Expected 28 contiguous half-integer float32 offsets in either order')
+    meta=json.loads((sub/'render.json').read_text(encoding='utf-8'))
+    if not np.array_equal(t,meta['offsets_along_geometric_normal_voxels']):
+        raise ValueError('Offset order differs between geometry and render metadata')
+    # The signed determinant follows increasing physical depth in either
+    # TIFF order. Reverse the associated status planes at the same time.
+    if t[0]>t[-1]:
+        a['offsets']=t=t[::-1].copy()
+        status=status[::-1]
     ok=status==3
     expected=np.stack([a['limits'][...,int(t>0)]>abs(float(t)) for t in a['offsets']])
     assert np.array_equal(ok,expected)
     current=guard.check(a['xyz'],a['direction'],a['valid'],13.5,True)[1]
     assert np.array_equal(ok,np.stack([current[...,int(t>0)]>abs(float(t)) for t in a['offsets']]))
     assert a['valid'].all()
-    assert status.shape==(28,80,80)
     assert a['direction'].dtype==np.float32 and a['xyz'].dtype==np.float32
-    assert np.array_equal(a['offsets'],np.arange(28)-13.5)
     assert a['xyz'].shape==(80,80,3)
     # Only check TIFF dimensions here. Native intensity parity is a separate study.
     layers=sorted((sub/'layers').glob('*.tif'))
@@ -147,6 +159,9 @@ def check_export(path, old, include_preserve=False, demo=False):
         if mode=='guard':
             for implementation in [guard]+([old] if old else []):
                 result,flags=implementation.correct(p,n,v,13.5)
+                if 'rounded_gate' in info:
+                    from rayguard.rounded_gate import repair
+                    result,_=repair(p,n,result,v,t,mode='guard',exhaustive=True)
                 assert np.array_equal(result,d), f'Direction mismatch on {name}'
                 assert np.array_equal(flags,base['model'])
                 assert np.array_equal(implementation.check(p,result,v,13.5)[0],after['model'])
@@ -185,6 +200,8 @@ def main():
     args=parser.parse_args()
     if not __debug__:
         parser.error('Run Python with assertions enabled')
+    if args.original and not (args.demo or args.operator):
+        parser.error('--original requires --demo or --operator')
     if args.preserve and not args.operator:
         parser.error('--preserve requires --operator')
     start=time.perf_counter()
@@ -205,7 +222,7 @@ def main():
         if args.preserve:
             report(args.out/'preserve.csv',[r for r in rows if r['method']=='preserve'])
     if old:
-        print('Original and candidate default guard fields agree with the evaluated exports')
+        print('Supplied reference and candidate guard fields agree with the evaluated exports')
     print('Elapsed seconds',round(time.perf_counter()-start,3))
 
 if __name__=='__main__':

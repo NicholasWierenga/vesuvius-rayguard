@@ -14,7 +14,7 @@ We evaluated all pixel cells, including ones touching incomplete vertex stencils
 | 800 | 2,313,200 | 0 | 0 | 0 | 0 | unchanged |
 | **Total** | **74,211,200** | **475,285** | **261,052** | **300,235** | **295,114** | **37.9%** |
 
-**Linear wins on total affected cells** but moves the center by up to 13.04 voxels and puts 1,793,217 directions more than 10° from bicubic. It introduces failures in 84,567 previously clear cells. Gaussian σ10 introduces 6,542 such cells. RayGuard leaves the center fixed, changes 3,008,819 directions, stays within 9.951° and introduces zero new failing triangles. Most pixels did not have this problem to begin with. PHerc. 800 is a clean control for this test. The claim concerns the selected depth range.
+**Linear wins on total affected cells** but moves the center by up to 13.04 voxels and puts 1,793,217 directions more than 10° from bicubic. It introduces failures in 84,567 previously clear cells. Gaussian σ10 introduces 6,542 such cells. RayGuard leaves the center fixed, changes 3,008,819 directions, stays within 9.951° and introduces zero new failing triangles under the requested analytical model. Most pixels did not have this problem to begin with. PHerc. 800 is a clean control for this test. The claim concerns the selected depth range.
 
 ## Real held-out stacks
 

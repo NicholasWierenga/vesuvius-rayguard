@@ -1,0 +1,291 @@
+{
+  "box": [
+    384,
+    1544,
+    512,
+    512
+  ],
+  "valid": 212288,
+  "baseline_cells": 21218,
+  "baseline_profiles": 188850,
+  "guard": {
+    "solve": {
+      "wall_median": 1819.738999940455,
+      "cpu_mean": 1765.625,
+      "trials": [
+        [
+          1819.738999940455,
+          1718.75
+        ],
+        [
+          1828.8449002429843,
+          1812.5
+        ],
+        [
+          1801.4600998722017,
+          1765.625
+        ]
+      ]
+    },
+    "original": {
+      "timing": {},
+      "stats": {},
+      "metrics": {
+        "affected": 16938,
+        "new_rounded_triangles": 0,
+        "new_rounded_cells": 0,
+        "new_tip_only_cells": 33,
+        "gained": 39525,
+        "lost": 10212,
+        "complete": 193521,
+        "edits": 0,
+        "max_tip_edit": 0.0
+      }
+    },
+    "reset": {
+      "timing": {
+        "wall_median": 337.2026002034545,
+        "cpu_mean": 322.9166666666667,
+        "trials": [
+          [
+            384.25250025466084,
+            359.375
+          ],
+          [
+            337.2026002034545,
+            312.5
+          ],
+          [
+            288.1823000498116,
+            296.875
+          ]
+        ]
+      },
+      "stats": {
+        "tested": 402895,
+        "shortcuts": 276279,
+        "enumerated": 126616,
+        "violations": 0,
+        "unresolved": 0,
+        "trials": 0,
+        "adjustments": 0,
+        "resets": 0
+      },
+      "metrics": {
+        "affected": 16938,
+        "new_rounded_triangles": 0,
+        "new_rounded_cells": 0,
+        "new_tip_only_cells": 33,
+        "gained": 39525,
+        "lost": 10212,
+        "complete": 193521,
+        "edits": 0,
+        "max_tip_edit": 0.0
+      }
+    },
+    "repair": {
+      "timing": {
+        "wall_median": 320.1588001102209,
+        "cpu_mean": 312.5,
+        "trials": [
+          [
+            320.1588001102209,
+            312.5
+          ],
+          [
+            342.5640999339521,
+            312.5
+          ],
+          [
+            317.49820010736585,
+            312.5
+          ]
+        ]
+      },
+      "stats": {
+        "tested": 402895,
+        "shortcuts": 276279,
+        "enumerated": 126616,
+        "violations": 0,
+        "unresolved": 0,
+        "trials": 0,
+        "adjustments": 0,
+        "resets": 0
+      },
+      "metrics": {
+        "affected": 16938,
+        "new_rounded_triangles": 0,
+        "new_rounded_cells": 0,
+        "new_tip_only_cells": 33,
+        "gained": 39525,
+        "lost": 10212,
+        "complete": 193521,
+        "edits": 0,
+        "max_tip_edit": 0.0
+      }
+    },
+    "exhaustive": {
+      "timing": {
+        "wall_median": 668.6539999209344,
+        "cpu_mean": 671.875,
+        "trials": [
+          [
+            668.6539999209344,
+            671.875
+          ]
+        ]
+      },
+      "stats": {
+        "tested": 402895,
+        "shortcuts": 0,
+        "enumerated": 402895,
+        "violations": 0,
+        "unresolved": 0,
+        "trials": 0,
+        "adjustments": 0,
+        "resets": 0
+      },
+      "metrics": {}
+    }
+  },
+  "preserve": {
+    "solve": {
+      "wall_median": 7372.4676999263465,
+      "cpu_mean": 7145.833333333333,
+      "trials": [
+        [
+          7072.5162997841835,
+          6921.875
+        ],
+        [
+          7372.4676999263465,
+          6937.5
+        ],
+        [
+          8658.728099893779,
+          7578.125
+        ]
+      ]
+    },
+    "original": {
+      "timing": {},
+      "stats": {},
+      "metrics": {
+        "affected": 13371,
+        "new_rounded_triangles": 59,
+        "new_rounded_cells": 50,
+        "new_tip_only_cells": 102,
+        "gained": 43069,
+        "lost": 134,
+        "complete": 195969,
+        "edits": 0,
+        "max_tip_edit": 0.0
+      }
+    },
+    "reset": {
+      "timing": {
+        "wall_median": 492.3255001194775,
+        "cpu_mean": 437.5,
+        "trials": [
+          [
+            492.3255001194775,
+            453.125
+          ],
+          [
+            495.50250032916665,
+            406.25
+          ],
+          [
+            444.67590004205704,
+            453.125
+          ]
+        ]
+      },
+      "stats": {
+        "tested": 524069,
+        "shortcuts": 369788,
+        "enumerated": 154281,
+        "violations": 62,
+        "unresolved": 62,
+        "trials": 0,
+        "adjustments": 0,
+        "resets": 29224
+      },
+      "metrics": {
+        "affected": 17538,
+        "new_rounded_triangles": 0,
+        "new_rounded_cells": 0,
+        "new_tip_only_cells": 0,
+        "gained": 20492,
+        "lost": 0,
+        "complete": 192454,
+        "edits": 29224,
+        "max_tip_edit": 2.3414690494537354
+      }
+    },
+    "repair": {
+      "timing": {
+        "wall_median": 390.34430030733347,
+        "cpu_mean": 369.7916666666667,
+        "trials": [
+          [
+            360.03310000523925,
+            359.375
+          ],
+          [
+            393.2476998306811,
+            375.0
+          ],
+          [
+            390.34430030733347,
+            375.0
+          ]
+        ]
+      },
+      "stats": {
+        "tested": 414285,
+        "shortcuts": 298356,
+        "enumerated": 115929,
+        "violations": 62,
+        "unresolved": 0,
+        "trials": 724,
+        "adjustments": 57,
+        "resets": 0
+      },
+      "metrics": {
+        "affected": 13313,
+        "new_rounded_triangles": 0,
+        "new_rounded_cells": 0,
+        "new_tip_only_cells": 52,
+        "gained": 43098,
+        "lost": 0,
+        "complete": 196124,
+        "edits": 56,
+        "max_tip_edit": 0.006567022297531366
+      }
+    },
+    "exhaustive": {
+      "timing": {
+        "wall_median": 771.3872003369033,
+        "cpu_mean": 750.0,
+        "trials": [
+          [
+            771.3872003369033,
+            750.0
+          ]
+        ]
+      },
+      "stats": {
+        "tested": 414285,
+        "shortcuts": 0,
+        "enumerated": 414285,
+        "violations": 62,
+        "unresolved": 0,
+        "trials": 724,
+        "adjustments": 57,
+        "resets": 0
+      },
+      "metrics": {}
+    }
+  }
+}

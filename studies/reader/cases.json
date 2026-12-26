@@ -1,0 +1,79 @@
+{
+  "w058": {
+    "mesh": "data/w058/tifxyz",
+    "flip": true,
+    "box": [
+      192,
+      2304,
+      4800,
+      2208
+    ],
+    "volume": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/"
+  },
+  "w060": {
+    "mesh": "data/w060/tifxyz",
+    "flip": true,
+    "box": [
+      960,
+      192,
+      3648,
+      4224
+    ],
+    "volume": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/"
+  },
+  "ag896": {
+    "mesh": "eligibility/0841/ag896/mesh",
+    "flip": false,
+    "box": [
+      1152,
+      192,
+      2688,
+      3456
+    ],
+    "volume": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/"
+  },
+  "ag405": {
+    "mesh": "eligibility/0841/ag405/mesh",
+    "flip": false,
+    "box": [
+      768,
+      0,
+      2880,
+      2688
+    ],
+    "volume": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/"
+  },
+  "w00": {
+    "mesh": "eligibility/0841/w00/mesh",
+    "flip": false,
+    "box": [
+      2112,
+      0,
+      2304,
+      3840
+    ],
+    "volume": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/"
+  },
+  "0009B": {
+    "mesh": "audit/0009B/mesh",
+    "flip": false,
+    "box": [
+      1920,
+      4608,
+      3072,
+      2304
+    ],
+    "volume": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/"
+  },
+  "0500P2": {
+    "mesh": "audit/0500P2/mesh",
+    "flip": false,
+    "box": [
+      0,
+      1344,
+      3072,
+      4416
+    ],
+    "volume": "PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/"
+  }
+}

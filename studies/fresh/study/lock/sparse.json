@@ -1,0 +1,54 @@
+{
+  "objects": "d5ea2b7cc982ac2971dad0fdbce7c64cec722a55768f6c42207d654c2d28efba",
+  "windows": {
+    "S4-low": {
+      "linear": 52518,
+      "may_intersect_sphere": true,
+      "native": 56367,
+      "objects": [
+        {
+          "key": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/25/29/22",
+          "minimum_center_distance": 0.0,
+          "target": false
+        },
+        {
+          "key": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/25/29/23",
+          "minimum_center_distance": 0.0,
+          "target": false
+        },
+        {
+          "key": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/26/29/23",
+          "minimum_center_distance": 0.0,
+          "target": true
+        }
+      ]
+    },
+    "S4-medium": {
+      "linear": 145924,
+      "may_intersect_sphere": true,
+      "native": 145511,
+      "objects": [
+        {
+          "key": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/46/30/9",
+          "minimum_center_distance": 13.080294450779833,
+          "target": false
+        },
+        {
+          "key": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/46/31/9",
+          "minimum_center_distance": 0.0,
+          "target": false
+        },
+        {
+          "key": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/47/30/9",
+          "minimum_center_distance": 20.78749566121151,
+          "target": false
+        },
+        {
+          "key": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/47/31/9",
+          "minimum_center_distance": 0.0,
+          "target": false
+        }
+      ]
+    }
+  }
+}

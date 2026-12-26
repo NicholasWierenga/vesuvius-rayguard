@@ -111,6 +111,9 @@ def export(bicubic, corrected, output, *, side=16, margin=8, min_spacing=.25, st
         _require(b[key]==g[key], f'Mismatch in {key}')
     for key in ('volume_origin_zyx','volume_shape_zyx'):
         _require(b.get(key)==g.get(key), f'Mismatch in {key}')
+    signatures = (b.get('center_samples_sha256'),g.get('center_samples_sha256'))
+    if all(signatures):
+        _require(signatures[0]==signatures[1], 'Different CT values at matched sampling centers')
     for key in ('xyz','original','valid'):
         _require(np.array_equal(gb[key],gg[key]), f'Nonmatching geometry in {key}')
     _require(np.array_equal(gb['direction'],gb['original']), 'Baseline directions are not native')
@@ -133,6 +136,8 @@ def export(bicubic, corrected, output, *, side=16, margin=8, min_spacing=.25, st
         'format': 'independent-ct-blocks-1', 'source':b['source'], 'parent_roi_xywh':b['roi_xywh'],
         'canvas_wh': b['canvas_wh'], 'dtype':b['dtype'], 'offsets':b['offsets_along_geometric_normal_voxels'],
         'block_side':side, 'minimum_margin':margin, 'grid_origin_xy':[x0+xstart, y0+ystart],
+        'checked_center_samples':bool(all(signatures)),
+        'corrected_rounded_gate':g.get('rounded_gate'),
         'source_sha256_of_decoded_layers_zyx':{'bicubic':_hash(vb),'corrected':_hash(vg)},
         'min_spacing_voxels':float(min_spacing), 'corrected_mode':g['mode'],
         'volume_shape_zyx':b.get('volume_shape_zyx'), 'volume_origin_zyx':b.get('volume_origin_zyx'),

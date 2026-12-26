@@ -1,0 +1,316 @@
+{
+  "0139_max": {
+    "box": [
+      7448,
+      3144,
+      512,
+      512
+    ],
+    "center": [
+      352,
+      256
+    ],
+    "coverage": 1.0,
+    "keys": [
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/20/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/20/22",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/21/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/21/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/21/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/21/22",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/22/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/22/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/22/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/22/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/23/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/44/23/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/20/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/20/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/20/22",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/21/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/21/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/21/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/21/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/21/22",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/22/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/22/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/22/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/22/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/23/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/45/23/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/20/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/20/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/20/22",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/21/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/21/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/21/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/21/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/21/22",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/22/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/22/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/22/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/22/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/23/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/46/23/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/21/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/21/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/21/22",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/22/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/22/19",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/22/20",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/22/21",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/23/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/23/19"
+    ],
+    "source": {
+      "id": "0139",
+      "mesh": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/",
+      "objects": {
+        "meta.json": 419,
+        "x.tif": 492998,
+        "y.tif": 492998,
+        "z.tif": 492998
+      },
+      "prior_volume": false,
+      "scale": [
+        0.05000000074505806,
+        0.05000000074505806
+      ],
+      "scan": "20250720065842",
+      "segment": "20260115000000",
+      "volume": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/",
+      "zarray": {
+        "chunks": [
+          128,
+          128,
+          128
+        ],
+        "compressor": null,
+        "dimension_separator": "/",
+        "dtype": "|u1",
+        "fill_value": 0,
+        "filters": null,
+        "order": "C",
+        "shape": [
+          20974,
+          6621,
+          6621
+        ],
+        "zarr_format": 2
+      }
+    },
+    "target": "max"
+  },
+  "1447_75": {
+    "box": [
+      1984,
+      500,
+      512,
+      512
+    ],
+    "center": [
+      256,
+      220
+    ],
+    "coverage": 1.0,
+    "keys": [
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/21/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/21/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/21/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/22/22",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/22/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/22/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/22/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/22/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/23/22",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/23/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/86/23/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/21/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/21/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/21/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/21/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/22/22",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/22/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/22/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/22/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/22/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/23/22",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/23/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/23/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/23/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/23/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/24/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/87/24/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/21/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/21/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/21/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/22/22",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/22/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/22/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/22/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/22/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/23/22",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/23/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/23/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/23/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/23/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/24/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/24/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/24/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/88/24/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/22/22",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/22/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/23/22",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/23/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/23/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/23/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/23/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/24/22",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/24/23",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/24/24",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/24/25",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/89/24/26"
+    ],
+    "source": {
+      "id": "1447",
+      "mesh": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/",
+      "objects": {
+        "meta.json": 287,
+        "x.tif": 370198,
+        "y.tif": 370198,
+        "z.tif": 370198
+      },
+      "prior_volume": true,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "scan": "20250509011039",
+      "segment": "20260928183143",
+      "volume": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/",
+      "zarray": {
+        "chunks": [
+          128,
+          128,
+          128
+        ],
+        "compressor": null,
+        "dimension_separator": "/",
+        "dtype": "|u1",
+        "fill_value": 0,
+        "filters": null,
+        "order": "C",
+        "shape": [
+          24297,
+          8343,
+          8343
+        ],
+        "zarr_format": 2
+      }
+    },
+    "target": "75"
+  },
+  "1447_max": {
+    "box": [
+      4104,
+      2544,
+      512,
+      512
+    ],
+    "center": [
+      256,
+      256
+    ],
+    "coverage": 1.0,
+    "keys": [
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/99/23/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/99/23/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/99/23/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/99/24/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/99/24/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/99/24/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/99/25/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/99/25/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/100/23/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/100/23/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/100/23/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/100/24/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/100/24/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/100/24/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/100/25/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/100/25/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/22/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/22/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/22/43",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/23/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/23/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/23/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/23/43",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/24/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/24/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/24/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/24/43",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/25/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/101/25/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/22/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/22/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/22/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/22/43",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/23/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/23/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/23/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/23/43",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/24/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/24/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/24/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/102/24/43",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/103/22/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/103/22/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/103/23/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/103/23/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/103/23/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/103/24/40",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/103/24/41",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/103/24/42",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/104/24/41"
+    ],
+    "source": {
+      "id": "1447",
+      "mesh": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/",
+      "objects": {
+        "meta.json": 287,
+        "x.tif": 370198,
+        "y.tif": 370198,
+        "z.tif": 370198
+      },
+      "prior_volume": true,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "scan": "20250509011039",
+      "segment": "20260928183143",
+      "volume": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/",
+      "zarray": {
+        "chunks": [
+          128,
+          128,
+          128
+        ],
+        "compressor": null,
+        "dimension_separator": "/",
+        "dtype": "|u1",
+        "fill_value": 0,
+        "filters": null,
+        "order": "C",
+        "shape": [
+          24297,
+          8343,
+          8343
+        ],
+        "zarr_format": 2
+      }
+    },
+    "target": "max"
+  }
+}

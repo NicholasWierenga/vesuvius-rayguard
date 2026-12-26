@@ -1,0 +1,227 @@
+{
+  "metadata": "9c45f9c34e7c00feaad86e5820cf97785de29fac83bada440476b3a51f8f216f",
+  "protocol": "ec56cfdc2f5e5a4021adadd8766b7be8ea3dc3ce56b0d88e112e06b8c0f62f5d",
+  "selected": [
+    {
+      "id": "0139",
+      "mesh": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/",
+      "objects": {
+        "meta.json": 419,
+        "x.tif": 492998,
+        "y.tif": 492998,
+        "z.tif": 492998
+      },
+      "prior_volume": false,
+      "scale": [
+        0.05000000074505806,
+        0.05000000074505806
+      ],
+      "scan": "20250720065842",
+      "segment": "20260115000000",
+      "volume": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/",
+      "zarray": {
+        "chunks": [
+          128,
+          128,
+          128
+        ],
+        "compressor": null,
+        "dimension_separator": "/",
+        "dtype": "|u1",
+        "fill_value": 0,
+        "filters": null,
+        "order": "C",
+        "shape": [
+          20974,
+          6621,
+          6621
+        ],
+        "zarr_format": 2
+      }
+    },
+    {
+      "id": "0500P2",
+      "mesh": "PHerc0500P2/segments/20250919184434-0500P2-wrap07_0919/mesh/20250919184434-on-20250820143440-9.362um.tifxyz/",
+      "objects": {
+        "meta.json": 423,
+        "x.tif": 8758,
+        "y.tif": 8758,
+        "z.tif": 8758
+      },
+      "prior_volume": false,
+      "scale": [
+        0.05000000074505806,
+        0.05000000074505806
+      ],
+      "scan": "20250720125517",
+      "segment": "20250919184434",
+      "volume": "PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/",
+      "zarray": {
+        "chunks": [
+          128,
+          128,
+          128
+        ],
+        "compressor": null,
+        "dimension_separator": "/",
+        "dtype": "|u1",
+        "fill_value": 0,
+        "filters": null,
+        "order": "C",
+        "shape": [
+          7057,
+          4196,
+          4196
+        ],
+        "zarr_format": 2
+      }
+    },
+    {
+      "id": "0343P",
+      "mesh": "PHerc0343P/segments/20250904233748-0_b2/mesh/20250904233748-on-20250521134555-8.64um.tifxyz/",
+      "objects": {
+        "meta.json": 285,
+        "x.tif": 90634,
+        "y.tif": 90634,
+        "z.tif": 90634
+      },
+      "prior_volume": false,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "scan": "20250510090703",
+      "segment": "20250904233748",
+      "volume": "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/",
+      "zarray": {
+        "chunks": [
+          128,
+          128,
+          128
+        ],
+        "compressor": null,
+        "dimension_separator": "/",
+        "dtype": "|u1",
+        "fill_value": 0,
+        "filters": null,
+        "order": "C",
+        "shape": [
+          5398,
+          5057,
+          5057
+        ],
+        "zarr_format": 2
+      }
+    },
+    {
+      "id": "1447",
+      "mesh": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/",
+      "objects": {
+        "meta.json": 287,
+        "x.tif": 370198,
+        "y.tif": 370198,
+        "z.tif": 370198
+      },
+      "prior_volume": true,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "scan": "20250509011039",
+      "segment": "20260928183143",
+      "volume": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/",
+      "zarray": {
+        "chunks": [
+          128,
+          128,
+          128
+        ],
+        "compressor": null,
+        "dimension_separator": "/",
+        "dtype": "|u1",
+        "fill_value": 0,
+        "filters": null,
+        "order": "C",
+        "shape": [
+          24297,
+          8343,
+          8343
+        ],
+        "zarr_format": 2
+      }
+    },
+    {
+      "id": "0009B",
+      "mesh": "PHerc0009B/segments/20250919123506-auto_grown_20250919053506178_inp_hr/mesh/20250919123506-on-20250521125136-8.64um.tifxyz/",
+      "objects": {
+        "meta.json": 288,
+        "x.tif": 411050,
+        "y.tif": 411050,
+        "z.tif": 411050
+      },
+      "prior_volume": true,
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "scan": "20250509053741",
+      "segment": "20250919123506",
+      "volume": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "zarray": {
+        "chunks": [
+          128,
+          128,
+          128
+        ],
+        "compressor": null,
+        "dimension_separator": "/",
+        "dtype": "|u1",
+        "fill_value": 0,
+        "filters": null,
+        "order": "C",
+        "shape": [
+          9598,
+          7837,
+          7837
+        ],
+        "zarr_format": 2
+      }
+    }
+  ],
+  "v1": {
+    "evidence/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/ablate.py": "2183e835e709fae7c82b062c3d52b725a2f05bb6b74b28b06277128684c96ef9",
+    "evidence/benchmark.py": "6a5888e2ae6be7f56002c298b4ec7ff6d886b565bc2dcbfffec9cd9d902651e4",
+    "evidence/crops.py": "e9670e26add68fd931966fcc7d1cbad0207f10ee2283ab92b7ba22565047c85b",
+    "evidence/ct_validation.py": "ffb9cee0897924abff04893bc46bc276ff896f5cce340f25bc5908212a588c5e",
+    "evidence/data.py": "447044b25872949297006791e12fe432b70612ff7f014a65c7da83cbc7ecef43",
+    "evidence/demo.py": "1de5880a3cbe4d6bc6ef0777a8367ff7647def3ebc207fd9f71f9c36041a2cf9",
+    "evidence/figures.py": "c9f34950fa249f26874f77f5e923402f9a4ab717b6df4045925847c080cfa85c",
+    "evidence/methods.py": "ecd4aa09f7e7afad99d067f4505b689fbfec66bd492bb682bf419d61fd8f27b7",
+    "evidence/native/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native/adapter.cpp": "00342ae8d2e4eb84bca261f87d95e4214dab372c93d82fe0560d7c752aa04c82",
+    "evidence/native/build.py": "19e90e31234c364a20db4cb6c9838bae99ce99878c2c7efd77e35accd2aa5fde",
+    "evidence/native/check.py": "c839b9fa19d7ba9b4cac27f52b4c3fe0cdbc065a72ee7072e1947e5741121631",
+    "evidence/native/oracle.py": "a508ca1e4081c5081a4749dba5a0e12c9f0780393724bc620c67fd3f3880453c",
+    "evidence/native/sources.json": "90ff1a26323323337c0b2f30b648138e8d0c529e4cca4693c72eba9c767762ff",
+    "evidence/objects.json": "92e2ae3cfc0baa3d680d421abb5a63f039aa8627b95c35598d6dfae5b6cb7f3b",
+    "evidence/parity.py": "601cd5abe433a19468e29690faf71ad1cef788244fe427b0c526073b688c4afe",
+    "evidence/patches.json": "31923f6063875e98381e593b3269983053abc56adc9f2ec098763a001be80e1a",
+    "evidence/results/ablate.json": "eae1953eab55ecbc9f098397492557d3ec44efa379898dd76b64fd8b5b25b0e3",
+    "evidence/results/seams.json": "0a5a217c10f459b294d5e09cd36bd15ee5d2272c41e3ce656d31677e596fbd2a",
+    "evidence/seams.py": "25c7ed3791299d7382621ca93ab2af2bacda2707a95de87e4729942df3a8b4c7",
+    "evidence/select.py": "6f8de72d44775dcbd63d6c88a6a546daef2e2495a58b867b3c2392051b8572d2",
+    "evidence/summarize.py": "14f8245d4536c2e64c6f2f1e254ed3f83c4bb0ff0f25a4f3f1a9f8531dba992a",
+    "evidence/whole.py": "65fc640e1db0660e745b180af9c8474daf45e7b126bc07daf9491117048d20ef",
+    "rayguard/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rayguard/__main__.py": "d4f8e6be490347dfbb4fedaf79534f1823b1a7541d0a25fb44bf333cf28cbbda",
+    "rayguard/build.py": "8d58508c390708860e0aa0af6d81b71bcb1d399f97054c8ecf9db64a5b0e998e",
+    "rayguard/grid.py": "0f4d31b2dcfd2e8bac2db31ae69a9caedb254b6ecb4924e242cb2d57d6172474",
+    "rayguard/guard.py": "9128060f39cbb17b00e232c16309563e63e6a5b1d5c7ca0052bb432e29c6792a",
+    "rayguard/kernel.cpp": "a79ef7ad0d1a7399d781cfeb2d90a4d9b249c8d0705d042592745f13db30bab4",
+    "rayguard/render.py": "ac5545ff2d97525bbb512b9d7756abde1dda1e93bc929539dc4be6b532a1fa59",
+    "rayguard/sample.py": "c76d677ce540711245c093e4d2b00eb4690c9bab76e915c38d26da1e1e2e06af",
+    "rayguard/tiles.py": "6165afb347f8c7eb6b83301c7d3f20bd688ff981a46976af33dd66223be8dda9",
+    "sources.json": "3d7c58b427ba6d63b28a6c85cafd7a60ad52a8f911252d7b814b0adff978c437"
+  }
+}

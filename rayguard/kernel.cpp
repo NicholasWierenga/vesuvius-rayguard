@@ -27,6 +27,7 @@ inline Vec unit(Vec u) { return u*(1.0/std::max(1e-30,length(u))); }
 // Four positively oriented triangles, covering BOTH choices of diagonal.
 struct Tri {
     int i,j,k;
+    Tri() = default;
     Tri(int x,int w,int m) {
         const int offsets[] = {0,1,w+1,w};
         i=x+offsets[m]; j=x+offsets[(m+1)%4]; k=x+offsets[(m+3)%4];
@@ -58,6 +59,7 @@ double refine_disc(Tri f,const float* p,const float* d,Vec ray,double a,double b
 // vertex values are quadratics. Return the open component containing zero.
 struct Interval {
     double minus,plus;
+    Interval() = default;
     explicit Interval(double t) : minus(t),plus(t) {}
     void clip(double a,double b,double c,Tri f,const float* p,const float* d,Vec ray) {
         if (c<=0) { minus=plus=0; return; }
@@ -234,3 +236,6 @@ API void relax(int h,int w,const float* p,const float* original,float* d,
         }
     }
 }
+#include "conserve.inc"
+#include "adaptive_refine.hpp"
+#include "polish.inc"

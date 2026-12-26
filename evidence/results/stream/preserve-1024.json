@@ -1,0 +1,156 @@
+{
+  "memory": {
+    "method": "memory",
+    "seconds": 20.642,
+    "peak_bytes": 321941504,
+    "bytes_written": 94730576,
+    "info": {
+      "mode": "preserve",
+      "source": null,
+      "roi_xywh": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "canvas_wh": [
+        1050,
+        1050
+      ],
+      "volume_origin_zyx": [
+        0,
+        0,
+        0
+      ],
+      "volume_shape_zyx": [
+        96,
+        1074,
+        1074
+      ],
+      "offsets_along_geometric_normal_voxels": [
+        -13.5,
+        -12.5,
+        -11.5,
+        -10.5,
+        -9.5,
+        -8.5,
+        -7.5,
+        -6.5,
+        -5.5,
+        -4.5,
+        -3.5,
+        -2.5,
+        -1.5,
+        -0.5,
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5,
+        12.5,
+        13.5
+      ],
+      "lock_border": true,
+      "tile_step": 256,
+      "dtype": "uint16",
+      "valid_pixels": 1048576,
+      "pixels": 1048576,
+      "changed_rays": 32018,
+      "max_tilt_degrees": 9.95000171661377,
+      "before_cells": 7161,
+      "after_cells": 4511,
+      "new_triangle_sites": 0,
+      "positive_offsets_gained": 10854,
+      "positive_offsets_lost": 0,
+      "warning_pixels": 6096,
+      "outside_samples": 0,
+      "supported_samples": 29360128,
+      "locally_positive_samples": 29319782
+    },
+    "decoded_sha256": "c8b903d9b38e81be08eafef12372228e13cd0a7f4d686268a54ade6dd3817eb2"
+  },
+  "stream": {
+    "method": "stream",
+    "seconds": 19.844,
+    "peak_bytes": 78999552,
+    "bytes_written": 94730396,
+    "info": {
+      "mode": "preserve",
+      "source": null,
+      "roi_xywh": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "canvas_wh": [
+        1050,
+        1050
+      ],
+      "volume_origin_zyx": [
+        0,
+        0,
+        0
+      ],
+      "volume_shape_zyx": [
+        96,
+        1074,
+        1074
+      ],
+      "offsets_along_geometric_normal_voxels": [
+        -13.5,
+        -12.5,
+        -11.5,
+        -10.5,
+        -9.5,
+        -8.5,
+        -7.5,
+        -6.5,
+        -5.5,
+        -4.5,
+        -3.5,
+        -2.5,
+        -1.5,
+        -0.5,
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5,
+        7.5,
+        8.5,
+        9.5,
+        10.5,
+        11.5,
+        12.5,
+        13.5
+      ],
+      "lock_border": true,
+      "tile_step": 256,
+      "dtype": "uint16",
+      "valid_pixels": 1048576,
+      "pixels": 1048576,
+      "changed_rays": 32018,
+      "before_cells": 7161,
+      "after_cells": 4511,
+      "new_triangle_sites": 0,
+      "positive_offsets_gained": 10854,
+      "positive_offsets_lost": 0,
+      "warning_pixels": 6096,
+      "outside_samples": 0,
+      "supported_samples": 29360128,
+      "locally_positive_samples": 29319782,
+      "max_tilt_degrees": 9.95000171661377
+    },
+    "decoded_sha256": "c8b903d9b38e81be08eafef12372228e13cd0a7f4d686268a54ade6dd3817eb2"
+  }
+}

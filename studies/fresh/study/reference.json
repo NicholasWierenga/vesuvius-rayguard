@@ -1,0 +1,37 @@
+{
+  "aggregate": "8bc4d1560ea1cc40c2ef2925005ed90df9c0420ef04e9e7c590293547645fabb",
+  "decoded_tables": {
+    "ct.csv": "6e9fd0bff68ef1f131251b349375dda8696a2ed91de5c2c01a7ddf40cb04be9b",
+    "eligibility.csv": "7d78ac0c61eb568d93973ac5f5e01347666e9e52feb3435fa2f535729c7c3981",
+    "geometry.csv": "22a2950af775067eaef55619e4f4d12abd0b45188323159dc63047cd1a7988be",
+    "latency.csv": "6ae5f1d3a82403c70aa9edc7b70efe2a682aebe6b99710f1264896f1558c1675",
+    "layers.csv": "8ac05baf862385a3d09c69c3bb11cd020596175125b4cdc52612655c7420b112",
+    "paired.csv": "43a84c46a1ac57882a46c72f4cbd4b8eb0318efe5d37e1f5da3e462c8c0481da",
+    "patches.csv": "37169bd6401a903242e2bf32271b170b4449c218f3038e98e9ccd06d69ecc0a4",
+    "repetitions.csv": "e227dae2021cca981bcfa0e2def3e550c86546773e4c14fced2c83e102e777dd",
+    "time.csv": "e9224f06cafec55bcbd747b7cf0ec58f929ea0802ad001cf0d5b274556eff88f",
+    "vs_native.csv": "25889f315e42f5399a28b55a48c6884c690765da1f908941f68612937c98691f"
+  },
+  "locks": {
+    "cohort.json": "3ef8a22f2f9623550fe5338c6cdd1e07f3a485471ebc97590c26b1474acbe6e9",
+    "objects.json": "d5ea2b7cc982ac2971dad0fdbce7c64cec722a55768f6c42207d654c2d28efba",
+    "protocol.md": "14305de98f61439b8beeab54c2573ed25945c5ead1486bb48715355033252e51",
+    "registration.json": "a5145ca5a98aa3042d375e289bedcc7c9e165d38bb790dc5968048e701b98129",
+    "selection.json": "2d2c4753930f42059323b0024662647e8b286756472ab0bfceb6dbbfeafb53ad",
+    "sparse.json": "28a8b3b6d9b2defb575bcc061408ffc201acb6754e9984f706e2d6c5aa4494d9",
+    "treatments.json": "9c853450d0329243a7cb839fdca3728e4722a27abb60d4eb8a5e36c6a7322d56",
+    "treatments_initial.json": "7de3db3a3364a252cf88eee43466d94a76e5ef998920e4ad951b2f7ce2a0eea5"
+  },
+  "masked_tables": {
+    "ct.csv": "6dacdea35ad666784958998b397c0f4a5f47babd78d3ff27ea2f8d14164a05c8",
+    "eligibility.csv": "7d78ac0c61eb568d93973ac5f5e01347666e9e52feb3435fa2f535729c7c3981",
+    "geometry.csv": "fce39fe884fa4a85293b496dee1272bb6670417ed807f036b1c748d1253574f9",
+    "latency.csv": "328a2acf3d10003754ba7d78066a9aef4db9a521083d5a2b98f191436de00939",
+    "layers.csv": "529c990503419cc085fe48f917b110b887f9a7e26ac5066d8f0f6e855eb39cb3",
+    "paired.csv": "bd25025cd453d4f15e8cd482f1bd444f484b2b17959071272f77cd00d9426639",
+    "patches.csv": "81c6bd9da134e45114f1d0407e2467b9c09c412cd083237cf4189a48c9082853",
+    "repetitions.csv": "40ae1be16966818104832a0d8f0780d203471e8f224e4e15dd941656d8ff6b4d",
+    "time.csv": "5326ae9201d5a94898a84c1df59898fbe47dee9cbfef213f6f1fe8b8e59a312f",
+    "vs_native.csv": "7270689a032db70a965da7f3b07c4c3df281aa827b3a293d21bd77e1e575d759"
+  }
+}

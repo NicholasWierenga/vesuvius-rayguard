@@ -27,20 +27,28 @@ def build(out):
 CORNER=((0,0),(0,1),(1,1),(1,0))
 
 def steps(q,v):
-    layers,h,w,_=q.shape
     if _lib is None:
         raise RuntimeError("Call build(out) before the step checks")
-    assert q.dtype==np.float32 and q.shape==(layers,h,w,3) and layers%2==0
-    assert np.all(np.isfinite(q)) and layers*h*w<2**29
+    # These guards protect the native integer products and buffer sizes,
+    # including when the function is imported directly under python -O.
+    q=np.asarray(q)
+    if q.dtype!=np.float32 or q.ndim!=4 or q.shape[-1]!=3:
+        raise ValueError('Expected float32 query positions shaped (layers,H,W,3)')
+    layers,h,w,_=q.shape
+    if min(layers,h,w)<1 or layers%2 or layers*h*w>=2**29 or not np.isfinite(q).all():
+        raise ValueError('Invalid dimensions or nonfinite query positions')
+    v=np.ascontiguousarray(v,bool)
+    if v.shape!=(h,w):
+        raise ValueError('Validity shape mismatch')
     # A nonzero binary32 value with exponent e has no bits below 2**(e-24).
     exps=np.frexp(q)[1]
     low=np.where(q!=0,exps,128).min((0,1,2))
     raw=np.ldexp(q.astype(float),24-low.astype(int))
-    assert np.all(raw==np.rint(raw)) and np.max(abs(raw))<2**51
-    assert np.max(np.ptp(raw,axis=(0,1,2)))<2**29
+    if np.max(abs(raw))>=2**51 or not np.all(raw==np.rint(raw)):
+        raise OverflowError('Scaled address exceeds the exact integer range')
+    if np.max(np.ptp(raw,axis=(0,1,2)))>=2**29:
+        raise OverflowError('Scaled coordinate span exceeds the determinant bound')
     points=np.ascontiguousarray(raw-raw[0,0,0],np.int64)
-    v=np.ascontiguousarray(v,bool)
-    assert v.shape==(h,w)
     sided=np.zeros((layers-1,2,h,w),'u1')
     full=np.zeros((layers-1,h,w),'u1')
     halves=np.zeros((2,h,w),'u1')

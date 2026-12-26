@@ -13,6 +13,8 @@ python -m rayguard.blocks ../ray-demo/bicubic ../ray-demo/guard ../blocks --side
 
 For a different pair, render the same source scan and same exact ROI using bicubic and the corrected mode. Match the layer count, step, flip, and volume registration. This exporter reads two whole ROI renders into memory. Start with a small region. Inputs must be trusted and paired. Matching metadata, coordinates, offsets and unchanged-ray intensities catch common mistakes and cannot prove identity of the scan.
 
+When both exports record `center_samples_sha256`, the block exporter also compares their sampled CT values at the original centers. That catches a mismatched source even when every ray has moved and two volumes share a filename. It covers only sampled centers. Older exports omit this field. The output records whether the check ran.
+
 The centered grid reserves at least the specified margin on each edge. In an 80 × 80 demo the 16 × 16 blocks cover the central 64 × 64 in a 4 × 4 grid. The tool checks the full ROI before choosing any work items, so a neighboring ray outside the selected block still counts.
 
 1. Require every measured location in a block to have status 3. Check that no two in-bounds, same-layer horizontal or vertical neighbors are closer than 0.25 voxel anywhere on those rays. Check endpoint orientation using the finite difference of the two outermost rounded coordinate layers on each side. These checks follow the profile packer. The gap is a geometric screen chosen for inspection, with no claim that 0.25 is optimal for ink.
@@ -61,6 +63,8 @@ For each of the 12 deliberately curved 80 × 80 regions, we split the central 64
 | Gaussian σ10 + simultaneous rollback | 123 | 96 | 26 | 19 |
 | Guard | 139 | 129 | 31 | 27 |
 | All possible bend blocks | 192 | 192 | 48 | 48 |
+
+**A fair comparison when keeping the native blocks.** Let every method keep a block if the original already qualifies, then try its own output only on the remainder. This changes simultaneous rollback from 96 to 100 of 192 blocks at side 16. Guard gives 129, plain capped smoothing 123 and linear 137. The other entries in the screened columns are unchanged. The arithmetic measures availability at the same canvas position. Linear uses different centers, so it cannot substitute directly into a registered stack. Run `python -m evidence.native_first` for both layouts on both panels.
 
 The default exporter retained all 61 qualifying native 16² blocks and added 68 from the corrected renders. It deferred the remaining 63. All four clean control crops retained all their native blocks unchanged. Linear produced more qualifying blocks while changing the original centers. Capped Gaussian smoothing used the same center points and a 9.95° rotation limit but introduced new analytical failures. The simultaneous rollback variant resets all vertices incident to a new failure until no new failing triangle remains.
 

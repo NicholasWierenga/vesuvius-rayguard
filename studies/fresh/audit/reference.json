@@ -1,0 +1,70 @@
+{
+  "anonymous": {
+    "all.csv": "bdc350454c50b55ce49a8cdf3807d2776a5698484ab965c695b82a6948816637",
+    "summary.csv": "19595d4ac3862b143596d0ffa2c415d2a3204aaec1810af7bb24bb31d4e60602"
+  },
+  "checker": {
+    "acceptance.py": {
+      "crlf": "all",
+      "sha256": "bcc7458383b94dc39d7a03deae670c267bacce48ded4e3115f3b1bf1a8a77ff8"
+    },
+    "blind_gate.py": {
+      "crlf": [
+        121,
+        122
+      ],
+      "sha256": "4dd2cc683f063f5433c418cdf4944a7f31e27b217025df87ce70e9687fc2e6a4"
+    },
+    "evidence/__init__.py": {
+      "crlf": "all",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/rounded/__init__.py": {
+      "crlf": [],
+      "sha256": "79af7256e24569e890b993a43eaff59b25e0b09f1459baa084a579b6c3e81438"
+    },
+    "evidence/rounded/exact.cpp": {
+      "crlf": [
+        67
+      ],
+      "sha256": "8e44a2ac0caa3d7eead03cfddff880c8b5853bd4788df9f94d36511394f49758"
+    },
+    "evidence/rounded/exact.py": {
+      "crlf": "all",
+      "sha256": "d3ab134dc9c179c872ac13cf6842bf60202f6694ac687e77723549f7b6035c08"
+    },
+    "evidence/rounded/synthetic.py": {
+      "crlf": [],
+      "sha256": "9d2d14e7a8e68976d108509edce2974dddd6530329bce43e5b117cddf1fb3b15"
+    },
+    "evidence/rounded/verify.py": {
+      "crlf": "all",
+      "sha256": "86d199c15d87ec833e8afe48e53991a2f9ace92e07a80d85d4607c95932e18f8"
+    }
+  },
+  "decoded": {
+    "comparison.csv": "0a33d5b70e87b0ff8aee9831e46453b502a9960410bc99386cf48094da2872f3",
+    "windows.csv": "dc39bd79b3e38051aa9be50638a235d907dc9fba39a3711bbb23fc43045d384e"
+  },
+  "dictionary": "3a40e00e25c4b4dc3fbe8ce7d6a2167ab8105a8d3f696514e5ea362d9a655d24",
+  "geometry": {
+    "W01": "a7d2a03c047ee8d260da057bc3b15adee0abdf91c310f7facfdc347ba1e0a614",
+    "W02": "b33b93100993bb9cfb38186b8b5c7b20ce7648421c1b736f9e670617b9e0a796",
+    "W03": "a407bcfde0150f1cf2c4933ccb66fd749328498cde6c2e8290596975e58ae420",
+    "W04": "ec8b9177fff756b5041cd0f108cf0b0391ac15c0903f546c54e07d2d19a10ec8",
+    "W05": "603d28662fef689f94a12ca721e9edbe069866f58949ac5c2c7ffffcb8dc3b0c",
+    "W06": "917b66cbc7d4a8d57770b27dd6fa2ac3564798ca58499c42b767203171ef4a66",
+    "W07": "bf2cbe6743743f1f57a02ed19af9add54632de2042d7519036e04306ea7a9067",
+    "W08": "05a288742b923c5b34009bf84430f4445a6e0b0507a9f9bddb4417c444cbecfb",
+    "W09": "8b2381966c06d3111e67894244fff72115f0c5bf3931921c4afaac180fb996d9",
+    "W10": "d04c73f73bc764c2419daca405dd7dbfe4c47e29be6cf60785cfc07b1961c619",
+    "W11": "a6eae014c455bfafca928907b8a1e65af363ef738279b8851e5567781e8b9cd5",
+    "W12": "6d25f44f5e791e7591ff98c6635ea54ce9e66290f5b6d75194392613459d62d5",
+    "W13": "97b6eda3a9d777c0a1bde06ffc49fbefe6ba3ba992719e811ca22072dd27a976",
+    "W14": "f6d469f45aef6907a83c8808f187a9293df565b8272a6b28480c24745250ac81",
+    "W15": "6a0f65d930e6d403ecad3aa87c84ff8b49e6b36ca720414c1742b3a8fda8f9a9",
+    "W16": "bd31030d69000ef02cf4ace7598125df23f208c442b2f73f0ead5f56fb837aa1"
+  },
+  "handoff": "190d4487ab43afcd15dcc4acfa5fcffc973043b2e6af6405c56a7990623462a3",
+  "treatments": "9c853450d0329243a7cb839fdca3728e4722a27abb60d4eb8a5e36c6a7322d56"
+}

@@ -1,0 +1,15 @@
+{
+  "active/rayguard/__init__.py": "active/evidence/__init__.py",
+  "baseline/rayguard/conserve.inc": "active/rayguard/conserve.inc",
+  "baseline/rayguard/grid.py": "active/rayguard/grid.py",
+  "baseline/rayguard/guard.py": "active/rayguard/guard.py",
+  "baseline/rayguard/polish.inc": "active/rayguard/polish.inc",
+  "full-qa/rayguard/adaptive_refine.hpp": "baseline/rayguard/adaptive_refine.hpp",
+  "full-qa/rayguard/conserve.inc": "active/rayguard/conserve.inc",
+  "full-qa/rayguard/grid.py": "active/rayguard/grid.py",
+  "full-qa/rayguard/guard.py": "active/rayguard/guard.py",
+  "full-qa/rayguard/kernel.cpp": "baseline/rayguard/kernel.cpp",
+  "full-qa/rayguard/polish.inc": "active/rayguard/polish.inc",
+  "full-qa/rayguard/preserve.py": "active/rayguard/preserve.py",
+  "full-qa/rayguard/sample.py": "active/rayguard/sample.py"
+}

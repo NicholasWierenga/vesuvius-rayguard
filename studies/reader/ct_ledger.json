@@ -1,0 +1,22 @@
+{
+  "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/": {
+    "unique": 1983,
+    "fills": 0,
+    "ledger": "c82cb4d202025dd98b8ba6a9cbf3dbc408c06f3c4b4183426135983ae11bb74a"
+  },
+  "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/": {
+    "unique": 1614,
+    "fills": 0,
+    "ledger": "d89c44358894ea8212330b8bbe161f002c5297e0e53a15b5714557902743c2aa"
+  },
+  "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/": {
+    "unique": 789,
+    "fills": 63,
+    "ledger": "be82e4669a8253686324e335c4ee78676d59bc4ce9a2d44b080da01001b8dca6"
+  },
+  "PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/": {
+    "unique": 1230,
+    "fills": 86,
+    "ledger": "cdc40b6352e3907140b6a8b62dd5628aa655632facc067b5797408ce2f1fd253"
+  }
+}

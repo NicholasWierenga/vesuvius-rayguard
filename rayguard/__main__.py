@@ -18,14 +18,28 @@ def main():
     parser.add_argument('--flip-normals', action='store_true')
     parser.add_argument('--lock-border', action='store_true', help='keep the outermost pixels unchanged')
     parser.add_argument('--tile-step', type=int, help='solve with shared locked borders at this pixel stride and recheck the assembled ROI')
-    parser.add_argument('--mode', choices=['guard','bicubic','linear'], default='guard')
+    parser.add_argument('--stream', action='store_true',
+                        help='stream tiled guard rendering via disk, requires --tile-step 2..1024')
+    parser.add_argument('--mode', choices=['guard','preserve','bicubic','linear'], default='guard')
+    parser.add_argument('--rounded-gate', action='store_true',
+                        help='repair new full-range failures on actual rounded queries at the default 28 depths')
     args = parser.parse_args()
+    if args.rounded_gate and (args.mode not in ('guard','preserve') or args.tile_step is not None
+                              or args.stream or args.layers!=28 or args.step!=1.):
+        parser.error('--rounded-gate needs one untiled guard or preserve ROI, 28 layers at unit step')
+    if args.stream and (args.mode not in ('guard','preserve') or args.tile_step is None):
+        parser.error('--stream needs --mode guard or preserve and --tile-step 2..1024')
     import zarr
     array = zarr.open_array(str(args.volume), mode='r')
     grid = Grid.read(args.mesh)
-    report = render(grid, array, args.roi, args.out, layers=args.layers, step=args.step,
-                    mode=args.mode, tile_step=args.tile_step, flip=args.flip_normals, lock_border=args.lock_border,
-                    source=dict(mesh=args.mesh.name, array=args.volume.name, group=args.volume.parent.name))
+    options = dict(layers=args.layers, step=args.step, tile_step=args.tile_step, flip=args.flip_normals,
+                   source=dict(mesh=args.mesh.name, array=args.volume.name, group=args.volume.parent.name))
+    if args.stream:
+        from .stream import render_stream
+        report = render_stream(grid, array, args.roi, args.out, mode=args.mode, **options)
+    else:
+        report = render(grid, array, args.roi, args.out, mode=args.mode, lock_border=args.lock_border,
+                        rounded_gate=args.rounded_gate, **options)
     print(json.dumps(report, indent=2))
 
 

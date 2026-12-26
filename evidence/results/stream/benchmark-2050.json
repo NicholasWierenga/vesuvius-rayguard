@@ -1,0 +1,43 @@
+{
+  "stream": {
+    "method": "stream",
+    "seconds": 22.353,
+    "peak_bytes": 107147264,
+    "bytes_written": 44706488,
+    "info": {
+      "mode": "guard",
+      "source": null,
+      "roi_xywh": [
+        0,
+        0,
+        2050,
+        2050
+      ],
+      "canvas_wh": [
+        2070,
+        2070
+      ],
+      "offsets_along_geometric_normal_voxels": [
+        -13.5,
+        13.5
+      ],
+      "lock_border": true,
+      "tile_step": 256,
+      "dtype": "uint16",
+      "valid_pixels": 4202500,
+      "pixels": 4202500,
+      "changed_rays": 59160,
+      "before_cells": 14343,
+      "after_cells": 14343,
+      "new_triangle_sites": 0,
+      "positive_offsets_gained": 0,
+      "positive_offsets_lost": 0,
+      "warning_pixels": 16400,
+      "outside_samples": 0,
+      "supported_samples": 8405000,
+      "locally_positive_samples": 8388600,
+      "max_tilt_degrees": 9.95000171661377
+    },
+    "decoded_sha256": "49c50406bbdfaacb309f9f3475f4887d8ed9a5a48aa1221c8c5597e267794525"
+  }
+}

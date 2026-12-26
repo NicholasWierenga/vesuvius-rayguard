@@ -15,7 +15,7 @@ python evidence/native/check.py
 python evidence/native/check.py /path/to/20261007213123-on-20250521140437-8.64um.tifxyz
 ```
 
-In PowerShell, use `$env:RAYS_NATIVE_DIR = Join-Path $env:TEMP "rays-cpu-oracle"` and `python evidence/native/build.py --work-dir $env:RAYS_NATIVE_DIR`. Keep the variable set in the shell that runs the comparison. GNU g++ 16.1.0 on 64-bit Windows with MinGW-w64 was tested. The Linux build path is provided for reproduction and has not been tested here.
+In PowerShell, use `$env:RAYS_NATIVE_DIR = Join-Path $env:TEMP "rays-cpu-oracle"` and `python evidence/native/build.py --work-dir $env:RAYS_NATIVE_DIR`. Keep the variable set in the shell that runs the comparison. GNU g++ 16.1.0 on 64-bit Windows with MinGW-w64 was tested. Ubuntu 24.04.3 under WSL2 with g++ 13.3 and Python 3.12.3 was also tested on the same physical host. Both platforms matched decoded samples on the three development regions in the [cross-platform comparison](../results/v2-comparison.json).
 
 `build.py` retrieves the upstream files listed in `sources.json` and verifies each SHA-256 digest. It downloads [Villa's license](https://github.com/ScrollPrize/villa/blob/54e1f07ad8097953035351f4b1db834ee1d59c99/LICENSE) alongside the sources. Keep the work directory private and separate from the source checkout. No upstream implementation or binary is included here.
 

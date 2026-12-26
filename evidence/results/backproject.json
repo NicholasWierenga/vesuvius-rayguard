@@ -1,0 +1,41 @@
+{
+  "sample": "0343",
+  "roi_xywh": [
+    4760,
+    960,
+    80,
+    80
+  ],
+  "box_xyz_size": [
+    4840,
+    3638,
+    10263,
+    32,
+    32,
+    32
+  ],
+  "nearest": {
+    "covered": 28273,
+    "total": 32768,
+    "coverage": 0.862823486328125,
+    "mae": 4.231351466063028,
+    "max_distance": 0.9993421357591911,
+    "source_status_violations": 0
+  },
+  "idw": {
+    "covered": 28273,
+    "total": 32768,
+    "coverage": 0.862823486328125,
+    "mae": 2.983088402037566,
+    "max_distance": 0.9993421357591911,
+    "source_status_violations": 0
+  },
+  "slab": {
+    "covered": 15557,
+    "total": 32768,
+    "coverage": 0.474761962890625,
+    "mae": 4.368965738895674,
+    "max_distance": 0.9996653235200579,
+    "source_status_violations": 0
+  }
+}

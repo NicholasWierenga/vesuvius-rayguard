@@ -1,0 +1,638 @@
+[
+  {
+    "mesh": "0343",
+    "mode": "bicubic",
+    "cells": 548,
+    "new": 0,
+    "positive_gained": 0,
+    "positive_lost": 0,
+    "tilt_deg": 0.0,
+    "changed": 0,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0343",
+    "mode": "linear",
+    "cells": 0,
+    "new": 0,
+    "positive_gained": 0,
+    "positive_lost": 0,
+    "tilt_deg": 0.0,
+    "changed": 0,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0343",
+    "mode": "guard",
+    "cells": 128,
+    "new": 0,
+    "positive_gained": 1959,
+    "positive_lost": 0,
+    "tilt_deg": 9.95000171661377,
+    "changed": 4280,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0343",
+    "mode": "preserve",
+    "cells": 36,
+    "new": 0,
+    "positive_gained": 2018,
+    "positive_lost": 0,
+    "tilt_deg": 9.95000171661377,
+    "changed": 4282,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0211",
+    "mode": "bicubic",
+    "cells": 777,
+    "new": 0,
+    "positive_gained": 0,
+    "positive_lost": 0,
+    "tilt_deg": 0.0,
+    "changed": 0,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0211",
+    "mode": "linear",
+    "cells": 499,
+    "new": 0,
+    "positive_gained": 0,
+    "positive_lost": 0,
+    "tilt_deg": 0.0,
+    "changed": 0,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0211",
+    "mode": "guard",
+    "cells": 0,
+    "new": 0,
+    "positive_gained": 2555,
+    "positive_lost": 0,
+    "tilt_deg": 9.95000171661377,
+    "changed": 5319,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0211",
+    "mode": "preserve",
+    "cells": 0,
+    "new": 0,
+    "positive_gained": 2555,
+    "positive_lost": 0,
+    "tilt_deg": 9.949990272521973,
+    "changed": 5319,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0306B",
+    "mode": "bicubic",
+    "cells": 2420,
+    "new": 0,
+    "positive_gained": 0,
+    "positive_lost": 0,
+    "tilt_deg": 0.0,
+    "changed": 0,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0306B",
+    "mode": "linear",
+    "cells": 902,
+    "new": 0,
+    "positive_gained": 0,
+    "positive_lost": 0,
+    "tilt_deg": 0.0,
+    "changed": 0,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0306B",
+    "mode": "guard",
+    "cells": 1728,
+    "new": 0,
+    "positive_gained": 6556,
+    "positive_lost": 24,
+    "tilt_deg": 9.95000171661377,
+    "changed": 6234,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  },
+  {
+    "mesh": "0306B",
+    "mode": "preserve",
+    "cells": 985,
+    "new": 0,
+    "positive_gained": 6844,
+    "positive_lost": 0,
+    "tilt_deg": 9.95000171661377,
+    "changed": 6211,
+    "samples": 179200,
+    "intensity_diff": 0,
+    "max_abs_intensity_diff": 0.0,
+    "status_diff": 0,
+    "geometry": {
+      "xyz": [
+        0,
+        0.0
+      ],
+      "direction": [
+        0,
+        0.0
+      ],
+      "original": [
+        0,
+        0.0
+      ],
+      "valid": [
+        0,
+        0.0
+      ],
+      "offsets": [
+        0,
+        0.0
+      ],
+      "before": [
+        0,
+        0.0
+      ],
+      "after": [
+        0,
+        0.0
+      ],
+      "limits": [
+        0,
+        0.0
+      ],
+      "prior_limits": [
+        0,
+        0.0
+      ]
+    },
+    "metadata_diff": []
+  }
+]

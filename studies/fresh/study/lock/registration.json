@@ -1,0 +1,10 @@
+{
+  "cohort": "3ef8a22f2f9623550fe5338c6cdd1e07f3a485471ebc97590c26b1474acbe6e9",
+  "geometry_protocol": "14305de98f61439b8beeab54c2573ed25945c5ead1486bb48715355033252e51",
+  "independent_ct_protocol": "cb6f581a4265112592f087ccfe542777e8fa577fb0077b0ef2b007d1392d267f",
+  "rounded_gate_freeze": "de4fabc251f406eaaa449f928fc3239b15621016db1ef052046b58c28c77b2bd",
+  "mandatory": ["bicubic", "linear", "gaussian_3", "gaussian_5", "gaussian_10", "gaussian_15", "gaussian_10_simultaneous", "gaussian_10_sequential", "guard", "preserve", "guard_rounded", "preserve_rounded"],
+  "gaussian": "Global Gaussian directions, reflected boundary, normalized and angularly capped at 9.95 degrees. Sigma in surface pixels.",
+  "rounded": "Apply sealed gate.run to Guard with preserve=False and Preserve with preserve=True, both with repair=True and fast=True.",
+  "additional": "Report additional independently declared solver arms separately, freeze before opening. No adjustments after any holdout score."
+}

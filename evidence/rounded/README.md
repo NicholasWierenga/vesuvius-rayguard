@@ -16,7 +16,7 @@ The PHerc. 841 demo at canvas ROI (600, 1760, 80, 80) contains 6,241 cells and 1
 | Recorded positive samples with a rounded warning | 4 | 8 |
 | Recorded warnings with a positive rounded path | 3 | 0 |
 
-Both newly affected cells were clear in bicubic and clear in the analytical corrected field. At signed depth −13.5 the following minimum vertex determinants become strictly negative using the actual first layer step. Coordinates are zero-based, relative to the ROI, and identify the cell's upper left corner. Triangle masks match `geometry.npz`.
+Both newly affected cells were clear in bicubic and clear in the analytical corrected field. At signed depth −13.5 the following minimum vertex determinants become strictly negative using the actual first layer step. Coordinates are zero-based, relative to the ROI, and identify the cell's upper left corner. Triangle masks match `geometry.npz`. The table uses the unscaled signed volume derivative for a one-pixel step on each raster axis and a one-voxel step in depth. Units are CT voxels cubed per square raster pixel per voxel of depth.
 
 | Local x | Local y | Mask | Analytical determinant | Rounded one-sided determinant |
 |---:|---:|---:|---:|---:|
@@ -48,7 +48,7 @@ For an additional comparison with 9cfd93d, first build that revision in a separa
 python -m evidence.rounded.verify --demo ../trial841 --original ../rayguard-v1 --out ../rounded-compare
 ~~~
 
-The optional `--original` imports the local reference package. The checker compares the default guard directions and triangle flags from both builds with the saved field. It checks the 28 layer dimensions, support, geometry, analytical flags and status mask. It does not independently recompute CT intensity values. Without any input flags, `python -m evidence.rounded.verify --out ../rounded-synthetic` runs just the synthetic checks. The script requires Python assertions to be enabled.
+The optional `--original` imports the local reference package. Confirm its revision and rebuild it locally first. The verifier compares the supplied library and does not verify its commit. The checker compares the default guard directions and triangle flags from both builds with the saved field. It checks the 28 layer dimensions, support, geometry, analytical flags and status mask. It does not independently recompute CT intensity values. Without any input flags, `python -m evidence.rounded.verify --out ../rounded-synthetic` runs just the synthetic checks. The script requires Python assertions to be enabled.
 
 ## Signed test
 

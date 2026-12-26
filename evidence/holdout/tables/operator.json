@@ -1,0 +1,30 @@
+{
+  "bicubic": {
+    "stacks": 25,
+    "samples": 4480000,
+    "different_values": 0,
+    "max_raw_error": 0.0,
+    "max_integer_error": 0
+  },
+  "linear": {
+    "stacks": 25,
+    "samples": 4480000,
+    "different_values": 0,
+    "max_raw_error": 0.0,
+    "max_integer_error": 0
+  },
+  "guard": {
+    "stacks": 25,
+    "samples": 4480000,
+    "different_values": 0,
+    "max_raw_error": 0.0,
+    "max_integer_error": 0
+  },
+  "preserve": {
+    "stacks": 25,
+    "samples": 4480000,
+    "different_values": 0,
+    "max_raw_error": 0.0,
+    "max_integer_error": 0
+  }
+}

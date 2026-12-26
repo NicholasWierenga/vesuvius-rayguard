@@ -1,0 +1,93 @@
+{
+  "active/rayguard/build.py": [
+    14
+  ],
+  "active/rayguard/fast.cpp": [
+    82
+  ],
+  "active/rayguard/fast.py": [
+    38
+  ],
+  "active/rayguard/gap_check.inc": "all",
+  "active/rayguard/gaussian_revert.py": [
+    58
+  ],
+  "active/rayguard/kernel.cpp": [
+    242
+  ],
+  "active/rayguard/spaced.py": "all",
+  "active/rayguard/spacing.inc": "all",
+  "baseline/rayguard/adaptive_refine.hpp": [
+    159,
+    160
+  ],
+  "baseline/rayguard/build.py": "all",
+  "baseline/rayguard/conserve.inc": [
+    89
+  ],
+  "baseline/rayguard/grid.py": "all",
+  "baseline/rayguard/guard.py": "all",
+  "fidelity/PROTOCOL.md": [
+    102
+  ],
+  "fidelity/aggregate.py": [
+    125
+  ],
+  "fidelity/score.py": [
+    202
+  ],
+  "full-qa/rayguard/adaptive_refine.hpp": [
+    159,
+    160
+  ],
+  "full-qa/rayguard/conserve.inc": [
+    89
+  ],
+  "full-qa/rayguard/grid.py": "all",
+  "full-qa/rayguard/guard.py": "all",
+  "full-qa/rayguard/preserve.py": [
+    86
+  ],
+  "full-qa/rayguard/sample.py": "all",
+  "lock/cohort.json": "all",
+  "lock/objects.json": "all",
+  "lock/protocol.md": [
+    25
+  ],
+  "lock/registration.json": [
+    9
+  ],
+  "lock/selection.json": "all",
+  "lock/sparse.json": "all",
+  "lock/treatments.json": "all",
+  "lock/treatments_initial.json": "all",
+  "rounded_solver/freeze.json": "all",
+  "rounded_solver/gate.cpp": "all",
+  "rounded_solver/gate.py": "all",
+  "tools/fetch.py": [
+    80,
+    81,
+    82
+  ],
+  "tools/freeze.py": [
+    26
+  ],
+  "tools/meta.py": [
+    23
+  ],
+  "tools/pins.py": [
+    26
+  ],
+  "tools/replay.py": [
+    123
+  ],
+  "tools/sealed.py": [
+    40
+  ],
+  "tools/select_random.py": [
+    104
+  ],
+  "tools/sparse.py": [
+    63
+  ]
+}

@@ -1,0 +1,3 @@
+* text eol=lf
+frozen/** -text whitespace=cr-at-eol,-blank-at-eof
+lock/** -text whitespace=cr-at-eol,-blank-at-eof

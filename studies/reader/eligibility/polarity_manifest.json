@@ -1,0 +1,432 @@
+{
+  "ag896": {
+    "source": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/",
+    "box_xywh": [
+      1152,
+      192,
+      2688,
+      3456
+    ],
+    "pitch_um": 9.366,
+    "published_layers": 28,
+    "expected": "reversed",
+    "tiles": [
+      {
+        "tile_yx": [
+          8,
+          14
+        ],
+        "local_sha256": "cafbb808bb39def656d8e82428673c37651137e2acf5c29b868bc8f8db11e4e0",
+        "source_sha256": "f46211a0e578ad11781cb80461fc2c8519b4ee7b6c939b5536ebd9c3d0634a83"
+      },
+      {
+        "tile_yx": [
+          8,
+          19
+        ],
+        "local_sha256": "ee703a7c4d355cf0d5d78cdb593b65a5a9849e4637752cb4d6d2784b4851c66a",
+        "source_sha256": "17836a421deb721540b42e35f8a55ce8663adbeb3b0318cd3a3c21a30a982f47"
+      },
+      {
+        "tile_yx": [
+          8,
+          24
+        ],
+        "local_sha256": "ef9453f2b07fc3b983d576a39e0232a1cabfd9cd773cfa0fb832703aef3e4bfe",
+        "source_sha256": "f46988278c586b7e0cfeb048247f92d731fd2ac779d373d3fd3bc4938ade8c5e"
+      },
+      {
+        "tile_yx": [
+          15,
+          14
+        ],
+        "local_sha256": "de755dc4f50670e885841b10ec50bae4fb2b90dc93aca5de0b0cdbc397a61137",
+        "source_sha256": "6b35ea0757126c71b7d0456c45b5a1de3fce9df024614072cde0dfc4f3b27b68"
+      },
+      {
+        "tile_yx": [
+          15,
+          19
+        ],
+        "local_sha256": "4b880555b02de5da93fd169a59a63a0b897d9dd41805b97417396e8a23fe109e",
+        "source_sha256": "02ede68df5e028634b0dcc086252e1845daf12dc9446d83df4bfc45525e5c6be"
+      },
+      {
+        "tile_yx": [
+          15,
+          24
+        ],
+        "local_sha256": "a5cccef49668039625f9723c490b080bd147e42313977b4daf16e7b10ab88241",
+        "source_sha256": "8bdc302e4e01cb6760749396e05d4937fccc7eda89d27a150cb36467b8c86ff3"
+      },
+      {
+        "tile_yx": [
+          21,
+          14
+        ],
+        "local_sha256": "7b29e66beb1ecc0bbfcb1442fce2334f1670b4019a47bf2a62923b6bad157b4b",
+        "source_sha256": "a81f974a6270f1611d08ec712e40c165f1f7dc97e03cefcc256b033073f45ee7"
+      },
+      {
+        "tile_yx": [
+          21,
+          19
+        ],
+        "local_sha256": "95312eed110e61d7e0afa2ef57c9e933f47b6a6ef0abbdcd7422c444aecec270",
+        "source_sha256": "5a366340a851b5633da9126551ca6d877346331d9aa794f4ec1916e50016cad2"
+      },
+      {
+        "tile_yx": [
+          21,
+          24
+        ],
+        "local_sha256": "657163ddb348bf602992cb35fb8e872f56ef552ab6c1a310fd085c5f859aebb4",
+        "source_sha256": "77e378d4de5aaffa7d8db31e7198b52cb13dbf23c804d6f35f8466fb124d4b92"
+      }
+    ]
+  },
+  "ag405": {
+    "source": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/",
+    "box_xywh": [
+      768,
+      0,
+      2880,
+      2688
+    ],
+    "pitch_um": 9.366,
+    "published_layers": 28,
+    "expected": "reversed",
+    "tiles": [
+      {
+        "tile_yx": [
+          5,
+          11
+        ],
+        "local_sha256": "c620303d544cb6edfd1bc868abf288329fd249bf36158e0195fd4042fde0a1bb",
+        "source_sha256": "f6b603a7559026e963a6a8a4061b9dccb737d77aef3d6c3a7fec0b9433c62858"
+      },
+      {
+        "tile_yx": [
+          5,
+          17
+        ],
+        "local_sha256": "83da350d52ac072e019114311ca4eb1d7ec9452c40c738604017d0ea4014151f",
+        "source_sha256": "250f27183a7132626aedcf07f7efba4dde1428a63883892d1a92c0703cc5b37f"
+      },
+      {
+        "tile_yx": [
+          5,
+          22
+        ],
+        "local_sha256": "20375fbbd899d977015b606dbae2bef729521e2ba58c62cc5dd681eeed43ac8d",
+        "source_sha256": "342f248a54340c2e6f707ef5bae5bc304252443024f694012ffbd9382489a74c"
+      },
+      {
+        "tile_yx": [
+          10,
+          11
+        ],
+        "local_sha256": "390b618864be6a9bc18b71b40fc33d305ef2ab6dbafe9294632aac84ff4c3e95",
+        "source_sha256": "1d1fdecda57211cec132c20715fec9c77247ad909d411e4a14237abf05e84858"
+      },
+      {
+        "tile_yx": [
+          10,
+          17
+        ],
+        "local_sha256": "f257ebdd1065f0eed1ed0ffbf503bcd2643176b1b34cfd9e7d23ce480f659f9e",
+        "source_sha256": "656175031db93c4da7379d89972894d17f38234a636dcfbe54393ff066a1598f"
+      },
+      {
+        "tile_yx": [
+          10,
+          22
+        ],
+        "local_sha256": "97ceeef473a081eba651deff48cb682aa24720082706ea10f109fe3719e99ff1",
+        "source_sha256": "0b8dbec21dcdb7c367281edd433e9cc348effe44e726feafbcbf5755cfbeb59c"
+      },
+      {
+        "tile_yx": [
+          15,
+          11
+        ],
+        "local_sha256": "2ec544c945d8bea53460ef96100b9b633479aa5503218eb8386ee01d3b393d4c",
+        "source_sha256": "f445df5a6f472d9c3c55812fc93a203ab7e6c4c4223c87dc8c344a729850f601"
+      },
+      {
+        "tile_yx": [
+          15,
+          17
+        ],
+        "local_sha256": "a40cea94e894d6bed6e1724b4c258d345ddcb078725592231e8f5e7bc74cd447",
+        "source_sha256": "f8e959771661ed560ebdaba58d6513e7b5ea02e748bba05c64e73295f32f0f63"
+      },
+      {
+        "tile_yx": [
+          15,
+          22
+        ],
+        "local_sha256": "b7f5cba050e9c564a213e7f665e97ff3029c4868c6c4fa8ccc846846d070b619",
+        "source_sha256": "eb64b6a486c9bc9a46c838064a0a070d894dd0fd380056cb7751ab8cdbebd656"
+      }
+    ]
+  },
+  "w00": {
+    "source": "PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/",
+    "box_xywh": [
+      2112,
+      0,
+      2304,
+      3840
+    ],
+    "pitch_um": 9.366,
+    "published_layers": 28,
+    "expected": "reversed",
+    "tiles": [
+      {
+        "tile_yx": [
+          7,
+          21
+        ],
+        "local_sha256": "40d7a05276d792ecf2284bce8043b7e5c9332c6b3e730f21beedec87ebd6e294",
+        "source_sha256": "b73445772ce1da414c6d0b3a06bba7f68721092ff124093120408db0e3c5d1c5"
+      },
+      {
+        "tile_yx": [
+          7,
+          25
+        ],
+        "local_sha256": "c07777bbccba4902848d31254168cc7c41e05c77ddf7abab3e0282a321581a03",
+        "source_sha256": "84a0c2821b9e6596ba6f3d264fc2e30897e550e57d3b6c52a0626d7e9736ab76"
+      },
+      {
+        "tile_yx": [
+          7,
+          30
+        ],
+        "local_sha256": "d4d9bc1d6e1880c49fae6c839ea72b8c3f544ba61dbd185342fa1b49bf7eb7db",
+        "source_sha256": "78159f076c2a603769f4aeaf40d307ba73cff5f28b8777259c0b33532af1ba3d"
+      },
+      {
+        "tile_yx": [
+          15,
+          21
+        ],
+        "local_sha256": "274c9a1e0e67d9aca13ad116bda8f2c6e72726f3f9d1958f807447f1d7b79407",
+        "source_sha256": "d373b4ec92083b88b27604d54f7f3bdc4bcc637f2e45b9f9612310ac035a0df9"
+      },
+      {
+        "tile_yx": [
+          15,
+          25
+        ],
+        "local_sha256": "0b811f160fbcbe404d10c6cd420e28ea15aee392e9565d9a79a5bee3883e03a6",
+        "source_sha256": "cb1aeacfb3168b23a677be5bb807e73ae2c6bfe396366f5bc7715f50827ee466"
+      },
+      {
+        "tile_yx": [
+          15,
+          30
+        ],
+        "local_sha256": "99d4bb95dbf29e4feebcdfed3fa1f9423018cf4ac12255515a7c1f72fd6bac95",
+        "source_sha256": "a606cb6b3d2f3f2f0175b0b223a6e41f30c291d31d505d8a0443313f4699c4bb"
+      },
+      {
+        "tile_yx": [
+          22,
+          21
+        ],
+        "local_sha256": "1b66635fc59d3ed72e7d69f9ad057f9294a0c06c2e017f0ddb107e347f59d7f8",
+        "source_sha256": "072dad1029f05ee9a0dd3eda19d829f934c4f312a528f214deebd42e7226ff97"
+      },
+      {
+        "tile_yx": [
+          22,
+          25
+        ],
+        "local_sha256": "0e2b4b2352592da7fb78de77fcd4daf791eb13f9579511f7c32fdadfb31b8523",
+        "source_sha256": "a7faeef1c64c3b31989cdd943775fbaece2089b0d580d6b359445a454c760170"
+      },
+      {
+        "tile_yx": [
+          22,
+          30
+        ],
+        "local_sha256": "421a8bd3032a4f3fa9cc80c57f60630c74cce924aa9016013bb6d1b0a9535ed0",
+        "source_sha256": "4a3afd8b036b73996f5be78072f40609d1258f912b629bea59cdf3a7ef5b328f"
+      }
+    ]
+  },
+  "0009B": {
+    "source": "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/surface-volumes/8.64um-1.2m-116keV-volume-20250521125136.zarr/",
+    "box_xywh": [
+      1920,
+      4608,
+      3072,
+      2304
+    ],
+    "pitch_um": 8.64,
+    "published_layers": 31,
+    "expected": "reversed",
+    "tiles": [
+      {
+        "tile_yx": [
+          40,
+          21
+        ],
+        "local_sha256": "49cf22cc17c6533102d4e55e5d72232f718ec4c518a8b3a79c3bca01b5cd36d8",
+        "source_sha256": "20c23fc8409464e0ddd050f30a668456bdc40184a7acedfc5eea80681a7bce11"
+      },
+      {
+        "tile_yx": [
+          40,
+          27
+        ],
+        "local_sha256": "939ea85b05b96897587c3ef214e4229a83e939b0466c53c385221ac8e031d1a1",
+        "source_sha256": "acc2fdab52ac332183d43c50484ce0d65694d7e7f93f00b4f825348003c73b2e"
+      },
+      {
+        "tile_yx": [
+          40,
+          33
+        ],
+        "local_sha256": "3251c25436d1dea4664a793805739eadb01733dd4ffcb4d9e09656d99334031c",
+        "source_sha256": "2ea8daedb34848342f1f4e1c946bbf64e4eca46d60509a87a3d87321f3d0d814"
+      },
+      {
+        "tile_yx": [
+          45,
+          21
+        ],
+        "local_sha256": "d7197b31f5589582d576281a8ee2e97805d19e120b5f3649f881b0da82b06589",
+        "source_sha256": "5e28fafe56624f15c4ceaa6ce3d423f0af0b1e6583cc013fe2cd05cd37a37724"
+      },
+      {
+        "tile_yx": [
+          45,
+          27
+        ],
+        "local_sha256": "de9dda103e9449eeb46eef2bf2a7fbc7a614332988bbfb90461919d53d725270",
+        "source_sha256": "089034a7c9bd2283fa48bc3843f7aff8b743b323a2af258d0f2158f700968c87"
+      },
+      {
+        "tile_yx": [
+          45,
+          33
+        ],
+        "local_sha256": "71968729ecfaff4a0e6de49dbfb08fd1c21e373f8e0ba8af3f3b7b26524ff762",
+        "source_sha256": "c71640b5e904cbeaf75cff5a4d30719eda890c1334ac47d46e6b65b72707ad5a"
+      },
+      {
+        "tile_yx": [
+          49,
+          21
+        ],
+        "local_sha256": "50d131cd513f8737af566e720c39631fa7dc4104643f26e32fdcf498cedbd899",
+        "source_sha256": "e23cb43857388d370387fa2b05994ac7a7f3ac52d03351ebf377b981c684b7e4"
+      },
+      {
+        "tile_yx": [
+          49,
+          27
+        ],
+        "local_sha256": "614bec55353667a56dea4bcb5272a2e5d5f39f73ae7c6b3a27c2a6debe8b2efe",
+        "source_sha256": "5c3a1102e30ace63024fba00092292f2aaf160f32eccf7f5f6bf8ea0c2c8e9bf"
+      },
+      {
+        "tile_yx": [
+          49,
+          33
+        ],
+        "local_sha256": "51e11e76820632165fa4412acc755cd0de34944c699b2779880b4112be1c3888",
+        "source_sha256": "b1cb41c6d90fef4d277637c51526b3c9ea18dfd35ac72166e090fd97c705a135"
+      }
+    ]
+  },
+  "0500P2": {
+    "source": "PHerc0500P2/segments/20250825181859--1/surface-volumes/9.362um-1.2m-113keV-volume-20250820143440.zarr/",
+    "box_xywh": [
+      0,
+      1344,
+      3072,
+      4416
+    ],
+    "pitch_um": 9.362,
+    "published_layers": 28,
+    "expected": "reversed",
+    "tiles": [
+      {
+        "tile_yx": [
+          19,
+          6
+        ],
+        "local_sha256": "12597461f57132677d0a046ad641d46222138dcce05849ad5a357c48c6a70fa7",
+        "source_sha256": "fe3257d38353acaa63e8f65a10f4cabc6931638ecc77793f87902334bf75c5ec"
+      },
+      {
+        "tile_yx": [
+          19,
+          12
+        ],
+        "local_sha256": "4fee2e0372c2d89c5aade971bae5ee4d89c41e0b6e4da9d8fcfd36eba206b195",
+        "source_sha256": "0f96f02d1a12a8aa6718357bc484251cce7058648bf460f50b10d78f3d47fec4"
+      },
+      {
+        "tile_yx": [
+          19,
+          18
+        ],
+        "local_sha256": "c9381b96e6457597af7556fa67b9c2b8a8f4add926fb8824e43f71e284d6825e",
+        "source_sha256": "a6c4ea6ebd678e245aca140fb002b80acb36c6a316f9a308642f38da95abd26d"
+      },
+      {
+        "tile_yx": [
+          27,
+          6
+        ],
+        "local_sha256": "79833065e14eb5838a6459de38c46f376973a091926edda0b6ea6f8ba25d04fc",
+        "source_sha256": "170fe7677856d4c9e7b98329e57c969c76fee8a93f237a8015a31d28c722ca23"
+      },
+      {
+        "tile_yx": [
+          27,
+          12
+        ],
+        "local_sha256": "c1bc1c78f512db8cec2f9ba1a43681c382e92ccb4d3840c391718c5a4d0d9189",
+        "source_sha256": "b133faa79ca24dee61863b1e2a660b43306270d1a701b5bb59f9e79672c2ae09"
+      },
+      {
+        "tile_yx": [
+          27,
+          18
+        ],
+        "local_sha256": "f05fefd2945f312c1eddc673b8e19783f716d409de36a812d5b3714660f3df65",
+        "source_sha256": "65e189ba80344aebb14c72049ac15add5c3f3bdad9e52f002e2862c5b8b5a954"
+      },
+      {
+        "tile_yx": [
+          36,
+          6
+        ],
+        "local_sha256": "fcbd18e6e429a0f8ac05ce69555e45890adef35eb05c57823768850191a2387d",
+        "source_sha256": "b948956459d8674102346dc5396b1a6ff21875696c7977a4595ac0877067daef"
+      },
+      {
+        "tile_yx": [
+          36,
+          12
+        ],
+        "local_sha256": "c598a9467c57ac1b296e1e6f8ffc2281ad2e7201822ecc74b9b53c5b8fdf01c8",
+        "source_sha256": "6a61a4b2d7acca533deade1cbab9adfb8238a26a209dc67b22386e01259923f0"
+      },
+      {
+        "tile_yx": [
+          36,
+          18
+        ],
+        "local_sha256": "c23d4c254bbff7799b96062b60d6591323376675094409510612add772265ec9",
+        "source_sha256": "9413f24f9b551b0a8a59810ef76af8737c3954614632173a1cc40cf34a2324d5"
+      }
+    ]
+  }
+}

@@ -7,9 +7,10 @@ python -m pip install -r requirements.txt
 python -m rayguard.build
 python -m pytest -q
 python -m evidence.demo ../ray-cache ../trial
+python -m evidence.check_demo ../trial
 ```
 
-The demo writes separate bicubic, linear and RayGuard results for the 9B corner. Expected affected cells after extraction are 371, 0 and 0 respectively. Each stack contains 179,200 in-bounds samples. For the difficult 841 region use another output directory.
+The demo writes bicubic, linear, guard and preserve results for the 9B corner. The reference bicubic has 371 affected cells. The original linear and guard examples have zero. Use the verifier to check all four outputs. Each stack contains 179,200 in-bounds samples. For the difficult 841 region use another output directory.
 
 ```sh
 python -m evidence.demo ../ray-cache ../trial841 --sample 0841 --roi 600 1760 80 80
@@ -17,7 +18,20 @@ python -m evidence.demo ../ray-cache ../trial841 --sample 0841 --roi 600 1760 80
 
 Expect 1,904 → 1,325 affected cells, 4,213 positive positions gained and 1,519 lost in the guarded render.
 
-## Rebuild all evidence
+## Linux and Windows checks
+
+Rebuild the C++ library per operating system. Ubuntu 24.04.3 on WSL2 used Python 3.12.3 and g++ 13.3. On mounted Windows filesystems use `python -m pytest -p no:cacheprovider --capture=sys -q` if file-descriptor capture cannot truncate a temporary file. The [comparison records](evidence/results/v2-comparison.json) cover these development crops, with four methods each.
+
+```sh
+python -m evidence.demo ../ray-cache ../demo343 --sample 0343 --roi 4760 960 80 80
+python -m evidence.demo ../ray-cache ../demo211 --sample 0211 --roi 3600 520 80 80
+python -m evidence.demo ../ray-cache ../demo306 --sample 0306B --roi 2120 3360 80 80
+python -m evidence.check_demo ../demo343 --native-cache ../ray-cache
+```
+
+For the last command first build the optional [native comparison](evidence/native/README.md). Repeat for each export. Use `--compare PATH` to compare another host's sample and status arrays. The two builds matched all 2,150,400 exported sample values, all statuses and every geometry array on these three crops. The native comparison matched decoded TIFF values for all four methods. Both corrected arms use their prepared points and directions. The tests ran on one physical host. This is a limited reproduction check.
+
+## Rebuild the original evidence
 
 Use the same cache path in every command. The public data run used about 454 MB of source objects. The scripts download whole meshes and intersecting CT chunks from the [public bucket](DATA.md) with limited retries. Existing files and new downloads for published benchmark objects are checked against [recorded hashes](evidence/objects.json). Other user-selected crops can require unlisted chunks. Keep the cache outside the checkout and separate from real Zarr arrays. It contains partial volumes. Use a complete local reconstruction for general rendering.
 
@@ -38,7 +52,15 @@ python -m evidence.parity ../ray-cache
 
 `select` regenerates all geometry-ranked crops. `benchmark` fetches CT on demand and evaluates every method against identical fixed targets. `whole` runs all-pixel geometry across the four reserved meshes at a stride of 640 cells. These scans take several minutes on one CPU core. `summarize` writes the CSVs in the destination. `seams` and `ablate` write JSON to the cache. Compare those outputs with [the recorded results](evidence/results). `figures` regenerates the cross-sections. `parity` checks development boundary support and independent CT interpolation at global float32 addresses. Running without `--native` omits native.csv from a fresh output directory.
 
-To enable the optional cached export test set `RAYGUARD_CACHE` to the **absolute** path of the populated cache, then rerun `python -m pytest -q`. On PowerShell use `$env:RAYGUARD_CACHE = (Resolve-Path ../ray-cache).Path`. On a POSIX shell use `export RAYGUARD_CACHE="$(cd ../ray-cache && pwd)"`. This test reads every held-out TIFF stack back from disk, compares it with benchmark input, checks clean controls and checks a joined export. Without cached inputs the real-data test skips. The expanded suite includes exact-contact and near-contact cases, reversed surfaces, a repeated-reversal mesh and an independent check of model and rounded layer differences.
+To enable the optional cached export test set `RAYGUARD_CACHE` to the **absolute** path of the populated cache, then rerun `python -m pytest -q`. On PowerShell use `$env:RAYGUARD_CACHE = (Resolve-Path ../ray-cache).Path`. On a POSIX shell use `export RAYGUARD_CACHE="$(cd ../ray-cache && pwd)"`. This test reads every held-out TIFF stack back from disk, compares it with benchmark input, checks clean controls and checks a joined export. Without cached inputs the real-data test skips. The original v1 suite had 16 tests. The extended suite adds numerical, export, geometry, fidelity, callback and stream regressions.
+
+## Numerical update
+
+The [verification guide](VERIFY.md) includes the eleven original adversarial cases, a direct test of the two rounded endpoint exceptions in PHerc. 841, the independent source comparison and a complete replay of the physical-box task. Both corrected arms are externally resampled from their own exported geometry. The native CPU comparison does not compute the corrections.
+
+## Additional studies
+
+[Preserve](PRESERVE.md) describes the development and matched-budget comparisons. [The separate holdout](evidence/holdout/README.md) pins both source revisions and records a new five-mesh evaluation. [Streaming](STREAMING.md) describes the memory and real tile comparisons. Each study provides its own input requirements.
 
 ## Reading the tables
 

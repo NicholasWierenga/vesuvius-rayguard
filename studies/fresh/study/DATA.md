@@ -1,0 +1,21 @@
+# Study inputs and credit
+
+The study uses transformed TIFXYZ coordinates and matching masked, level-zero, uncompressed uint8 CT from [the Vesuvius Challenge AWS Open Data collection](https://registry.opendata.aws/vesuvius-challenge-herculaneum-scrolls/). The scans were acquired at ESRF Grenoble in 2025 and accessed anonymously on 26 December 2026 UTC. The links open metadata.
+
+| Alias | PHerc. | Scan | TIFXYZ segment | CT volume |
+|---|---|---|---|---|
+| S1 | 139, winding 057 | 20250720065842 | [20260127000000](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260127000000-w057_2026012713/mesh/20260127000000-on-20250728140407-9.362um.tifxyz/meta.json) | [20250728140407](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/.zarray) |
+| S2 | 1447, winding 062 | 20250509011039 | [20260928183145](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183145-w062/mesh/20260928183145-on-20250521151220-8.64um.tifxyz/meta.json) | [20250521151220](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/.zarray) |
+| S3 | 814 | 20250719170512 | [20251001060526](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/segments/20251001060526-auto_grown_20251001060526760/mesh/20251001060526-on-20250804134230-9.362um.tifxyz/meta.json) | [20250804134230](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/.zarray) |
+| S4 | 9B | 20250509053741 | [20250919135433](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/segments/20250919135433-auto_grown_20250919065433578_inp_hr/mesh/20250919135433-on-20250521125136-8.64um.tifxyz/meta.json) | [20250521125136](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/.zarray) |
+| S5 | 139, winding 023 | 20250720065842 | [20260311000000](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260311000000-w023_202603112281/mesh/20260311000000-on-20250728140407-9.362um.tifxyz/meta.json) | [20250728140407](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/.zarray) |
+
+S3 did not yield a complete set of eligible windows in the bounded search. S5 was the predetermined reserve. S4 supplied two windows where actual interpolation taps intersect absent chunks. The study keeps their geometry and excludes their CT scores for every method. The [Zarr v2 specification](https://zarr-specs.readthedocs.io/en/latest/v2/v2.0.html#chunks) defines a logical fill value for missing chunks. The study does not count it as a measured intensity.
+
+The verified input cache contains 141 real objects totaling 255,128,290 bytes, plus six small bucket listings. Of the 124 CT keys in [the CT manifest](lock/objects.json), 117 identify stored chunks and seven denote confirmed sparse fill. The [sparse-contact record](lock/sparse.json) documents the exclusion. The [mesh and metadata hashes](public_mesh_pins.json) cover all five grids and four distinct level-zero array headers. The source bundle contains public object names and digests, without source arrays.
+
+## Dataset citation
+
+Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. *Vesuvius Challenge – CT Scans of Herculaneum Papyri*. Vesuvius Challenge. [Organizer citation guidance](https://scrollprize.org/data#how-to-cite).
+
+The source data and derived CT material remain under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the [public bucket license](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/LICENSE.txt). Changes during replay include grid interpolation, bounded ray correction, local trilinear resampling, reconstruction and numerical aggregation. The [MIT license](LICENSE) covers original software and documentation separately.
